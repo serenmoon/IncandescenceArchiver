@@ -1,0 +1,186 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2049234556541399269",
+    "created_at": "2026-04-28T21:09:25.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-28T22:09:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2049234556541399269"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1527630932370661376",
+          "start": 3,
+          "username": "yuerMTF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2049234556541399269",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2048773863304311131",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuerMTF: 很反感的几件事:\n1.叫mtf是男的，就算手术了也是男的\n2.叫南通母的\n3.让顺男女装/当男娘\n4.说男娘是女的\n5.说mtf是男娘/南通\n6.见到xyn就说是mtf\n实际是:\n1.mtf是女的\n2.南通是男生\n3.每个人都有自己的审美\n4.男娘是男…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2049234556541399269",
+        "created_at": "2026-04-28T21:09:25.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-28T22:09:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2049234556541399269"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1527630932370661376",
+              "start": 3,
+              "username": "yuerMTF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2049234556541399269",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2048773863304311131",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuerMTF: 很反感的几件事:\n1.叫mtf是男的，就算手术了也是男的\n2.叫南通母的\n3.让顺男女装/当男娘\n4.说男娘是女的\n5.说mtf是男娘/南通\n6.见到xyn就说是mtf\n实际是:\n1.mtf是女的\n2.南通是男生\n3.每个人都有自己的审美\n4.男娘是男…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1527630932370661376",
+        "conversation_id": "2048773863304311131",
+        "created_at": "2026-04-27T14:38:48.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-27T15:38:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2048773863304311131"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2048773863304311131",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 7985,
+          "like_count": 161,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "很反感的几件事:\n1.叫mtf是男的，就算手术了也是男的\n2.叫南通母的\n3.让顺男女装/当男娘\n4.说男娘是女的\n5.说mtf是男娘/南通\n6.见到xyn就说是mtf\n实际是:\n1.mtf是女的\n2.南通是男生\n3.每个人都有自己的审美\n4.男娘是男的\n5.mtf不等于男娘/南通\n6.xyn不一定是mtf"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "",
+        "id": "2024429427975974912",
+        "name": "🇺🇸🇹🇼🇨🇦Dorian🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045072345946341376/DsS-k34z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 33,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 19
+        },
+        "username": "shshu15528",
+        "verified": false
+      },
+      {
+        "created_at": "2022-05-20T12:43:20.000Z",
+        "description": "泛性恋，友跨顺女（再问带把），小魅魔，坏猫猫，双鱼座，老公@sunnyTommy1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 29,
+                "username": "sunnyTommy1"
+              }
+            ]
+          }
+        },
+        "id": "1527630932370661376",
+        "location": "老婆怀里",
+        "name": "🏳️‍🌈羽儿（YuR）🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2039231461233168524",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1850938702958403584/Ly-Mb4Vv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3792,
+          "following_count": 1744,
+          "like_count": 8648,
+          "listed_count": 15,
+          "media_count": 889,
+          "tweet_count": 4951
+        },
+        "username": "yuerMTF",
+        "verified": false
+      }
+    ]
+  }
+}

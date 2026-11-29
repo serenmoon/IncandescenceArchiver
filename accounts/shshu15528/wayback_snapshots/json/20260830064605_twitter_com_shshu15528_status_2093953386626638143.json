@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2093953386626638143",
+    "created_at": "2026-08-30T06:46:05.000Z",
+    "display_text_range": [
+      0,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-30T07:46:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2093953386626638143"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1967772123478581249",
+          "start": 3,
+          "username": "Mr_HenryMorgan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2093953386626638143",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1809
+    },
+    "referenced_tweets": [
+      {
+        "id": "2042018091404816816",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Mr_HenryMorgan: 我最讨厌的就是那些外国人，来中国“旅游”几天，就觉得自己看懂了中国。点个外卖、刷刷拼多多、吃几顿饭、拍几张高楼大厦的照片，再被路人友好地拉去合个影，就敢大言不惭地说：“这就是真实的中国。”…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2093953386626638143",
+        "created_at": "2026-08-30T06:46:05.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-30T07:46:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2093953386626638143"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1967772123478581249",
+              "start": 3,
+              "username": "Mr_HenryMorgan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2093953386626638143",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1809
+        },
+        "referenced_tweets": [
+          {
+            "id": "2042018091404816816",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Mr_HenryMorgan: 我最讨厌的就是那些外国人，来中国“旅游”几天，就觉得自己看懂了中国。点个外卖、刷刷拼多多、吃几顿饭、拍几张高楼大厦的照片，再被路人友好地拉去合个影，就敢大言不惭地说：“这就是真实的中国。”…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967772123478581249",
+        "conversation_id": "2042018091404816816",
+        "created_at": "2026-04-08T23:13:46.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-04-09T00:13:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2042018091404816816"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2042018091404816816",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我最讨厌的就是那些外国人，来中国“旅游”几天，就觉得自己看懂了中国。点个外卖、刷刷拼多多、吃几顿饭、拍几张高楼大厦的照片，再被路人友好地拉去合个影，就敢大言不惭地说：“这就是真实的中国。”\n\n你们根本没见过中国老百姓凌晨五点挤地铁赶去996工厂的样子，没见过35岁被优化后在招聘群里像狗一样投简历却石沉大海的绝望，没见过父母砸锅卖铁供孩子上培训班却换来一个“内卷”结果的眼泪，更没见过老人重病时一家人跪在医院走廊里为几十万手术费四处借钱、最终放弃治疗的崩溃。\n\n你们不知道我们买房要掏空六个钱包、背三十年房贷，成了房奴还得感恩戴德；你们不知道小区物业勾结黑势力，业主想换个物业都能被威胁、被殴打、被起诉，最后只能忍气吞声；你们更不知道，当普通人遇到不公、想维权的时候，面对的是层层阻挠、被约谈、被喝茶、甚至被“寻衅滋事”。\n\n你们只看到灯红酒绿的表象，只享受了低人权优势下的廉价服务、廉价劳动力、廉价消费，就敢站在道德制高点对中国指手画脚。\n我恶心透了你们这种浅薄的“中国通”，然后发到 youtube为了博取流量！\n\n真正的中国，不是你们镜头里那几栋会发光的玻璃幕墙，而是千千万万底层老百姓被压得喘不过气的血汗、被榨干的青春、被无视的尊严，以及一套在关键时刻永远不站在弱者一边的“法制”。\n\n想评价中国？先把眼睛睁开，看看那些你们永远不会去住的小区、永远不会去排队的医院、永远不会去上的工厂流水线，去看看多少房奴依然还着贷款却无法居住的烂尾楼！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1934,
+          "impression_count": 1113872,
+          "like_count": 9155,
+          "quote_count": 375,
+          "reply_count": 973,
+          "retweet_count": 1809
+        },
+        "reply_settings": "everyone",
+        "text": "我最讨厌的就是那些外国人，来中国“旅游”几天，就觉得自己看懂了中国。点个外卖、刷刷拼多多、吃几顿饭、拍几张高楼大厦的照片，再被路人友好地拉去合个影，就敢大言不惭地说：“这就是真实的中国。”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "一只xyn含糖3个月，，，同类互fo？喵~恋人：@Johnsprm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "Johnsprm"
+              }
+            ]
+          }
+        },
+        "id": "2024429427975974912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2093953386626638143",
+        "name": "Taro🏳️‍⚧️💜🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053239627679715328/z6eP9MUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 56,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 28
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-16T02:06:57.000Z",
+        "description": "人类观察员",
+        "id": "1967772123478581249",
+        "is_identity_verified": true,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2093676166435717416",
+        "name": "HenryMorgan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967772123478581249/1784217790",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077785869004771328/utmkSf-O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15927,
+          "following_count": 1390,
+          "like_count": 14995,
+          "listed_count": 35,
+          "media_count": 1095,
+          "tweet_count": 8490
+        },
+        "url": "",
+        "username": "Mr_HenryMorgan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

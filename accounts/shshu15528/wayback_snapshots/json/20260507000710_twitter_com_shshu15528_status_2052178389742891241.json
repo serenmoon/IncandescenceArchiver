@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2052178389742891241",
+    "created_at": "2026-05-07T00:07:10.000Z",
+    "edit_controls": {
+      "editable_until": "2026-05-07T01:07:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2052178389742891241"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1982449259774656512",
+          "start": 3,
+          "username": "smiroyama"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2052178389742891241",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 75
+    },
+    "referenced_tweets": [
+      {
+        "id": "2051918156613276102",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @smiroyama: 自取其辱九件套：\n1、试图改变父母（把他们的人生问题当成自己的责任）；\n2、给别人买很贵的东西，自己却舍不得用好的；\n3、沉迷扮演受害者角色，长期自怨自艾；\n4、把大量注意力浪费在不值得的人和烂事上；\n5、用卑微讨好的方式换取他人的认可；\n6、强行…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2052178389742891241",
+        "created_at": "2026-05-07T00:07:10.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-07T01:07:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2052178389742891241"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1982449259774656512",
+              "start": 3,
+              "username": "smiroyama"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2052178389742891241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 75
+        },
+        "referenced_tweets": [
+          {
+            "id": "2051918156613276102",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @smiroyama: 自取其辱九件套：\n1、试图改变父母（把他们的人生问题当成自己的责任）；\n2、给别人买很贵的东西，自己却舍不得用好的；\n3、沉迷扮演受害者角色，长期自怨自艾；\n4、把大量注意力浪费在不值得的人和烂事上；\n5、用卑微讨好的方式换取他人的认可；\n6、强行…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1982449259774656512",
+        "conversation_id": "2051918156613276102",
+        "created_at": "2026-05-06T06:53:05.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-06T07:53:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2051918156613276102"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2051918156613276102",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "自取其辱九件套：\n1、试图改变父母（把他们的人生问题当成自己的责任）；\n2、给别人买很贵的东西，自己却舍不得用好的；\n3、沉迷扮演受害者角色，长期自怨自艾；\n4、把大量注意力浪费在不值得的人和烂事上；\n5、用卑微讨好的方式换取他人的认可；\n6、强行进入不适合自己的圈子或关系；\n7、长期忽视自己的需求，压低自我存在感；\n8、花大量时间反复分析有毒的亲密关系；\n9、分不清轻重缓急，在小事上消耗，在关键处失焦。"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 171,
+          "impression_count": 32253,
+          "like_count": 619,
+          "quote_count": 10,
+          "reply_count": 144,
+          "retweet_count": 75
+        },
+        "reply_settings": "everyone",
+        "text": "自取其辱九件套：\n1、试图改变父母（把他们的人生问题当成自己的责任）；\n2、给别人买很贵的东西，自己却舍不得用好的；\n3、沉迷扮演受害者角色，长期自怨自艾；\n4、把大量注意力浪费在不值得的人和烂事上；\n5、用卑微讨好的方式换取他人的认可；\n6、强行进入不适合自己的圈子或关系；"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "",
+        "id": "2024429427975974912",
+        "name": "🇺🇸🇹🇼🇨🇦Dorian🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045072345946341376/DsS-k34z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 59,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 23
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false
+      },
+      {
+        "created_at": "2025-10-26T14:08:58.000Z",
+        "description": "sharing and making some funny memes\nDeveloping https://t.co/pJ9VtduSxe 🍥\nfriends🥰: @Huang_Yut1ng @fukui_p26 @qianxunchan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 83,
+                "username": "Huang_Yut1ng"
+              },
+              {
+                "end": 107,
+                "start": 97,
+                "username": "fukui_p26"
+              },
+              {
+                "end": 120,
+                "start": 108,
+                "username": "qianxunchan"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "hrt.mahiro.uk",
+                "end": 70,
+                "expanded_url": "http://hrt.mahiro.uk",
+                "start": 47,
+                "url": "https://t.co/pJ9VtduSxe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mizukiakiyama.com",
+                "end": 23,
+                "expanded_url": "http://mizukiakiyama.com",
+                "start": 0,
+                "url": "https://t.co/YPl1rDopW0"
+              }
+            ]
+          }
+        },
+        "id": "1982449259774656512",
+        "location": "绪山寺",
+        "name": "Smirnova 🏳️‍⚧️🍡",
+        "pinned_tweet_id": "2044751664612323796",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046272487093313536/37Hos-Hz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4483,
+          "following_count": 2164,
+          "like_count": 10155,
+          "listed_count": 12,
+          "media_count": 1497,
+          "tweet_count": 6083
+        },
+        "url": "https://t.co/YPl1rDopW0",
+        "username": "smiroyama",
+        "verified": true
+      }
+    ]
+  }
+}

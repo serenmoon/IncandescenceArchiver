@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2035962433391767552"
+      ]
+    },
+    "author_id": "2024429427975974912",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2035962443122577800",
+    "created_at": "2026-03-23T06:10:47.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-23T07:10:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2035962443122577800"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/AY0SDgGjR3",
+          "end": 23,
+          "expanded_url": "https://x.com/shshu15528/status/2035962443122577800/photo/1",
+          "media_key": "3_2035962433391767552",
+          "start": 0,
+          "url": "https://t.co/AY0SDgGjR3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2035962443122577800",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/AY0SDgGjR3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2244,
+        "media_key": "3_2035962433391767552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HEExC9JbMAAiim2.jpg",
+        "width": 1008
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2035962433391767552"
+          ]
+        },
+        "author_id": "2024429427975974912",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2035962443122577800",
+        "created_at": "2026-03-23T06:10:47.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-23T07:10:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2035962443122577800"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AY0SDgGjR3",
+              "end": 23,
+              "expanded_url": "https://x.com/shshu15528/status/2035962443122577800/photo/1",
+              "media_key": "3_2035962433391767552",
+              "start": 0,
+              "url": "https://t.co/AY0SDgGjR3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2035962443122577800",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/AY0SDgGjR3"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "🚪50",
+        "id": "2024429427975974912",
+        "name": "仕水🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032614141400420352/T-7_3WNn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 25,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 11
+        },
+        "username": "shshu15528",
+        "verified": false
+      }
+    ]
+  }
+}

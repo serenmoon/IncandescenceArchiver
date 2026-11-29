@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121607786081443840"
+      ],
+      "media_source_tweet_id": [
+        "2121607956080836983"
+      ]
+    },
+    "author_id": "2024429427975974912",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122190007272460730",
+    "created_at": "2026-11-16T04:48:20.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:48:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122190007272460730"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1343151486432399360",
+          "start": 3,
+          "username": "StarryNocts"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6pfRL6POqh",
+          "end": 66,
+          "expanded_url": "https://x.com/StarryNocts/status/2121607956080836983/video/1",
+          "media_key": "13_2121607786081443840",
+          "start": 43,
+          "url": "https://t.co/6pfRL6POqh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122190007272460730",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2121607786081443840"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121607956080836983",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @StarryNocts: 为了纪念tyw在痔疮中的痛苦 我为他做了一期大周报 https://t.co/6pfRL6POqh"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 279383,
+        "height": 1080,
+        "media_key": "13_2121607786081443840",
+        "preview_image_url": "https://pbs.twimg.com/media/HXF3L7kWEAAfxkI.jpg",
+        "public_metrics": {
+          "view_count": 4669
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121607786081443840/vid/avc1/1868x1080/NdfudtlapNeutd8d.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121607786081443840/vid/avc1/622x360/JZUydweAW3-77kBQ.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121607786081443840/vid/avc1/466x270/1h-FPT6wLw-RkMjc.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121607786081443840/vid/avc1/1244x720/vIvp6HD9Wlpgv2iH.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121607786081443840/pl/BUTRLjdeXVia0FGo.m3u8?v=aad"
+          }
+        ],
+        "width": 1868
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121607786081443840"
+          ],
+          "media_source_tweet_id": [
+            "2121607956080836983"
+          ]
+        },
+        "author_id": "2024429427975974912",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122190007272460730",
+        "created_at": "2026-11-16T04:48:20.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:48:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122190007272460730"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1343151486432399360",
+              "start": 3,
+              "username": "StarryNocts"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6pfRL6POqh",
+              "end": 66,
+              "expanded_url": "https://x.com/StarryNocts/status/2121607956080836983/video/1",
+              "media_key": "13_2121607786081443840",
+              "start": 43,
+              "url": "https://t.co/6pfRL6POqh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122190007272460730",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121607786081443840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121607956080836983",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @StarryNocts: 为了纪念tyw在痔疮中的痛苦 我为他做了一期大周报 https://t.co/6pfRL6POqh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121607786081443840"
+          ]
+        },
+        "author_id": "1343151486432399360",
+        "conversation_id": "2121607956080836983",
+        "created_at": "2026-11-14T14:15:28.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T15:15:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121607956080836983"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6pfRL6POqh",
+              "end": 49,
+              "expanded_url": "https://x.com/StarryNocts/status/2121607956080836983/video/1",
+              "media_key": "13_2121607786081443840",
+              "start": 26,
+              "url": "https://t.co/6pfRL6POqh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121607956080836983",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121607786081443840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 8278,
+          "like_count": 168,
+          "quote_count": 2,
+          "reply_count": 15,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "为了纪念tyw在痔疮中的痛苦 我为他做了一期大周报 https://t.co/6pfRL6POqh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "恋人@Bbzv0186 家长党/含糖一年/双向/进过精卫戒网瘾/精分/互fo欢迎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Bbzv0186"
+              }
+            ]
+          }
+        },
+        "id": "2024429427975974912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122190007272460730",
+        "name": "MeiLiN🏳️‍⚧️🍥🇺🇲🇹🇼",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120002877628231680/MD4EGHwQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 114,
+          "like_count": 15,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 40
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-27T11:07:31.000Z",
+        "description": "🏳‍⚧mtx｜备用:@StarryNoct｜姐姐:@smiroyama",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "StarryNoct"
+              },
+              {
+                "end": 35,
+                "start": 25,
+                "username": "smiroyama"
+              }
+            ]
+          }
+        },
+        "id": "1343151486432399360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122178674887999739",
+        "name": "​碎星✨",
+        "pinned_tweet_id": "2037145943125221540",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1343151486432399360/1788007697",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093682145500057600/1ydeUACT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2133,
+          "following_count": 1029,
+          "like_count": 4128,
+          "listed_count": 3,
+          "media_count": 221,
+          "tweet_count": 10235
+        },
+        "url": "",
+        "username": "StarryNocts",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

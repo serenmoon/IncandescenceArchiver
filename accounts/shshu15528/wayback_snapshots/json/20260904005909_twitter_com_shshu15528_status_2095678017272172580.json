@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2095678017272172580",
+    "created_at": "2026-09-04T00:59:09.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-04T01:59:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2095678017272172580"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1990094131906195457",
+          "start": 3,
+          "username": "panhao0604"
+        },
+        {
+          "end": 27,
+          "id": "1844296703282925568",
+          "start": 16,
+          "username": "xupaopaogm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2095678017272172580",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2095334553053487252",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @panhao0604: @xupaopaogm 撸管都戒不了还想戒毒？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2095678017272172580",
+        "created_at": "2026-09-04T00:59:09.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-04T01:59:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2095678017272172580"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1990094131906195457",
+              "start": 3,
+              "username": "panhao0604"
+            },
+            {
+              "end": 27,
+              "id": "1844296703282925568",
+              "start": 16,
+              "username": "xupaopaogm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095678017272172580",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095334553053487252",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @panhao0604: @xupaopaogm 撸管都戒不了还想戒毒？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1990094131906195457",
+        "conversation_id": "2095330941736738944",
+        "created_at": "2026-09-03T02:14:21.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-03T03:14:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2095334553053487252"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1844296703282925568",
+              "start": 0,
+              "username": "xupaopaogm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2095334553053487252",
+        "in_reply_to_user_id": "1844296703282925568",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 16321,
+          "like_count": 261,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095330941736738944",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xupaopaogm 撸管都戒不了还想戒毒？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "一只xyn含糖7个月，，，同类互fo？喵~恋人：@Johnsprm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "Johnsprm"
+              }
+            ]
+          }
+        },
+        "id": "2024429427975974912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2095678017272172580",
+        "name": "美柃🏳️‍⚧️💜🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053239627679715328/z6eP9MUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 59,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 30
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-16T16:26:55.000Z",
+        "description": "我们要飞向何方\n-我打算待会去码头整点薯条",
+        "id": "1990094131906195457",
+        "is_identity_verified": true,
+        "location": "亚洲",
+        "most_recent_tweet_id": "2095673284377682333",
+        "name": "mortal",
+        "pinned_tweet_id": "2085342779295617245",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990094131906195457/1784643198",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073279702241071104/WEaWn9Jv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1125,
+          "following_count": 760,
+          "like_count": 5110,
+          "listed_count": 0,
+          "media_count": 494,
+          "tweet_count": 2867
+        },
+        "url": "",
+        "username": "panhao0604",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1925123366492745729/NGDodCQg_bigger.jpg",
+          "description": "BiyaPay 中文",
+          "url": "https://twitter.com/BIYAPAYOFFICIAL",
+          "user_id": [
+            "1404674977866018816"
+          ]
+        },
+        "created_at": "2024-10-10T08:39:40.000Z",
+        "description": "一个月入六位数的在读学生\n社群：https://t.co/ca1KIZR1dm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+p6SwFbw5XkxkY…",
+                "end": 39,
+                "expanded_url": "https://t.me/+p6SwFbw5XkxkYjM9",
+                "start": 16,
+                "url": "https://t.co/ca1KIZR1dm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/xupaopaogm",
+                "end": 23,
+                "expanded_url": "http://t.me/xupaopaogm",
+                "start": 0,
+                "url": "https://t.co/Y5iofZ2Nni"
+              }
+            ]
+          }
+        },
+        "id": "1844296703282925568",
+        "is_identity_verified": false,
+        "location": "交流DM👉",
+        "most_recent_tweet_id": "2095676844368683481",
+        "name": "徐跑跑",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1844296703282925568/1788329744",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087195072202981376/a5vvH7bW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46375,
+          "following_count": 7882,
+          "like_count": 45818,
+          "listed_count": 117,
+          "media_count": 2532,
+          "tweet_count": 43367
+        },
+        "url": "https://t.co/Y5iofZ2Nni",
+        "username": "xupaopaogm",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

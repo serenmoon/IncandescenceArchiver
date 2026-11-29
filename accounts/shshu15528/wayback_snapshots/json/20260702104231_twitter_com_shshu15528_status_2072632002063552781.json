@@ -1,0 +1,133 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2072631993238736896"
+      ]
+    },
+    "author_id": "2024429427975974912",
+    "conversation_id": "2072632002063552781",
+    "created_at": "2026-07-02T10:42:31.000Z",
+    "edit_controls": {
+      "editable_until": "2026-07-02T11:42:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2072632002063552781"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/HjWKhcFQOY",
+          "end": 23,
+          "expanded_url": "https://x.com/shshu15528/status/2072632002063552781/photo/1",
+          "media_key": "3_2072631993238736896",
+          "start": 0,
+          "url": "https://t.co/HjWKhcFQOY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2072632002063552781",
+    "lang": "zxx",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/HjWKhcFQOY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2072631993238736896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HMN30Qsa0AAwHWP.jpg",
+        "width": 862
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2072631993238736896"
+          ]
+        },
+        "author_id": "2024429427975974912",
+        "conversation_id": "2072632002063552781",
+        "created_at": "2026-07-02T10:42:31.000Z",
+        "edit_controls": {
+          "editable_until": "2026-07-02T11:42:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2072632002063552781"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HjWKhcFQOY",
+              "end": 23,
+              "expanded_url": "https://x.com/shshu15528/status/2072632002063552781/photo/1",
+              "media_key": "3_2072631993238736896",
+              "start": 0,
+              "url": "https://t.co/HjWKhcFQOY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2072632002063552781",
+        "lang": "zxx",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/HjWKhcFQOY"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "一只xyn含糖3个月，，，同类互fo？喵~",
+        "id": "2024429427975974912",
+        "name": "🇺🇸🇹🇼🇨🇦Dorian🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053239627679715328/z6eP9MUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 55,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 27
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2072632451621625857",
+        "7_2072632457476947968",
+        "7_2072632476984590336",
+        "3_2072632477949317120"
+      ]
+    },
+    "author_id": "2024429427975974912",
+    "conversation_id": "2072632540113076642",
+    "created_at": "2026-07-02T10:44:39.000Z",
+    "edit_controls": {
+      "editable_until": "2026-07-02T11:44:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2072632540113076642"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/RjtgVXTiEw",
+          "end": 61,
+          "expanded_url": "https://x.com/shshu15528/status/2072632540113076642/video/1",
+          "media_key": "3_2072632451621625857",
+          "start": 38,
+          "url": "https://t.co/RjtgVXTiEw"
+        },
+        {
+          "display_url": "pic.x.com/RjtgVXTiEw",
+          "end": 61,
+          "expanded_url": "https://x.com/shshu15528/status/2072632540113076642/video/1",
+          "media_key": "7_2072632457476947968",
+          "start": 38,
+          "url": "https://t.co/RjtgVXTiEw"
+        },
+        {
+          "display_url": "pic.x.com/RjtgVXTiEw",
+          "end": 61,
+          "expanded_url": "https://x.com/shshu15528/status/2072632540113076642/video/1",
+          "media_key": "7_2072632476984590336",
+          "start": 38,
+          "url": "https://t.co/RjtgVXTiEw"
+        },
+        {
+          "display_url": "pic.x.com/RjtgVXTiEw",
+          "end": 61,
+          "expanded_url": "https://x.com/shshu15528/status/2072632540113076642/video/1",
+          "media_key": "3_2072632477949317120",
+          "start": 38,
+          "url": "https://t.co/RjtgVXTiEw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2072632540113076642",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "微信 ID： JX18351325121兄弟姐妹们这个就是个傻子一定要避雷 https://t.co/RjtgVXTiEw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2072632451621625857",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HMN4O8TaoAEhl5o.jpg",
+        "width": 862
+      },
+      {
+        "duration_ms": 11168,
+        "height": 1280,
+        "media_key": "7_2072632457476947968",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2072632457476947968/pu/img/mBzdLsWrC1VbqJi-.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2072632457476947968/pu/vid/avc1/320x568/pyI3n4eZiCxAtpyR.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2072632457476947968/pu/vid/avc1/480x852/n-ayd0CSRwizMXdu.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2072632457476947968/pu/vid/avc1/720x1280/h5pKogzo7AI4e5TS.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2072632457476947968/pu/pl/gr_Hiq_dcJaWSqFO.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 33320,
+        "height": 1280,
+        "media_key": "7_2072632476984590336",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2072632476984590336/pu/img/R9csmhcjIKEcIxWl.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2072632476984590336/pu/vid/avc1/320x568/cm9u6r2ONZPGmyGX.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2072632476984590336/pu/vid/avc1/480x852/6yTxFWxhIC8shdBM.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2072632476984590336/pu/vid/avc1/720x1280/PmWoJTh8T6cJYU6a.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2072632476984590336/pu/pl/JoHQW4ov4I22WmHv.m3u8?tag=12"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2072632477949317120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HMN4QeYbUAAcMvO.jpg",
+        "width": 920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2072632451621625857",
+            "7_2072632457476947968",
+            "7_2072632476984590336",
+            "3_2072632477949317120"
+          ]
+        },
+        "author_id": "2024429427975974912",
+        "conversation_id": "2072632540113076642",
+        "created_at": "2026-07-02T10:44:39.000Z",
+        "edit_controls": {
+          "editable_until": "2026-07-02T11:44:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2072632540113076642"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RjtgVXTiEw",
+              "end": 61,
+              "expanded_url": "https://x.com/shshu15528/status/2072632540113076642/video/1",
+              "media_key": "3_2072632451621625857",
+              "start": 38,
+              "url": "https://t.co/RjtgVXTiEw"
+            },
+            {
+              "display_url": "pic.x.com/RjtgVXTiEw",
+              "end": 61,
+              "expanded_url": "https://x.com/shshu15528/status/2072632540113076642/video/1",
+              "media_key": "7_2072632457476947968",
+              "start": 38,
+              "url": "https://t.co/RjtgVXTiEw"
+            },
+            {
+              "display_url": "pic.x.com/RjtgVXTiEw",
+              "end": 61,
+              "expanded_url": "https://x.com/shshu15528/status/2072632540113076642/video/1",
+              "media_key": "7_2072632476984590336",
+              "start": 38,
+              "url": "https://t.co/RjtgVXTiEw"
+            },
+            {
+              "display_url": "pic.x.com/RjtgVXTiEw",
+              "end": 61,
+              "expanded_url": "https://x.com/shshu15528/status/2072632540113076642/video/1",
+              "media_key": "3_2072632477949317120",
+              "start": 38,
+              "url": "https://t.co/RjtgVXTiEw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2072632540113076642",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "微信 ID： JX18351325121兄弟姐妹们这个就是个傻子一定要避雷 https://t.co/RjtgVXTiEw"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "一只xyn含糖3个月，，，同类互fo？喵~",
+        "id": "2024429427975974912",
+        "name": "🇺🇸🇹🇼🇨🇦Dorian🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053239627679715328/z6eP9MUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 55,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 28
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false
+      }
+    ]
+  }
+}
