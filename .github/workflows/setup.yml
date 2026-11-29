@@ -146,11 +146,19 @@ jobs:
         run: |
           OWNER=${{ steps.info.outputs.owner }}
           REPO=${{ steps.info.outputs.repo }}
+          # 只有"没有 README"或"README 是本脚本生成的"才重写；
+          # 仓库里自己维护的 README（比如本工具仓库的文档）绝不覆盖。
+          if [ -f README.md ] && ! grep -q "<!-- auto-generated-archive-readme -->" README.md; then
+            echo "已存在自定义 README，跳过生成"
+            exit 0
+          fi
           # 多账号时用第一个账号名做标题，并列出全部账号
           FIRST=$(echo "${{ steps.info.outputs.accounts }}" | head -1)
           curl -fsSL "https://raw.githubusercontent.com/sjshb57/Test/main/README.template.md" \
             -o README.md 2>/dev/null || echo "# 推文存档" > README.md
-          sed -i "s/{USERNAME}/${FIRST}/g; s/{OWNER}/${OWNER}/g" README.md
+          # 模板里的阅读链接是 {OWNER}.github.io/{USERNAME}/，多账号时 USERNAME 要换成仓库名
+          sed -i "s|{OWNER}.github.io/{USERNAME}/|{OWNER}.github.io/${REPO}/|g" README.md
+          sed -i "s/{USERNAME}/${FIRST}/g; s/{OWNER}/${OWNER}/g; s/{REPO}/${REPO}/g" README.md
           echo "" >> README.md
           echo "---" >> README.md
           echo "" >> README.md
@@ -160,6 +168,9 @@ jobs:
             if [ -z "$U" ]; then continue; fi
             echo "- [@${U}](https://twitter.com/${U})" >> README.md
           done <<< "${{ steps.info.outputs.accounts }}"
+          # 打上标记：下次运行时据此判断这份 README 是自动生成的、可以安全重写
+          echo "" >> README.md
+          echo "<!-- auto-generated-archive-readme -->" >> README.md
 
       - name: 推送第一阶段
         run: |
