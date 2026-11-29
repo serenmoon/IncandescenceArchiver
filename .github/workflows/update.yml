@@ -95,7 +95,9 @@ jobs:
             fi
           fi
           ACCOUNTS="${{ steps.info.outputs.accounts }}"
-          ACCOUNTS_JSON=$(echo "$ACCOUNTS" | awk '{printf "'\''%s'\'', ", $0}' | sed "s/, $//")
+          # 生成 JS 数组字面量：['a','b']。不要用 awk 拼引号（转义在 YAML/shell 里极易出错，
+          # 一旦漏引号就会写出 ACCOUNTS_HARDCODED = [a, b] 这种非法 JS，整个页面直接白屏）
+          ACCOUNTS_JSON=$(echo "$ACCOUNTS" | grep -v '^$' | sed "s/.*/'&'/" | paste -sd, -)
           sed -i "s/const ACCOUNTS_HARDCODED = \[.*\]/const ACCOUNTS_HARDCODED = [${ACCOUNTS_JSON}]/" index.html || true
           echo "✅ archive.py ($(wc -l < /tmp/archive.py) 行)"
 
