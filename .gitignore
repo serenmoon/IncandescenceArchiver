@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 账号数据（本仓库只放工具，存档数据在各自账号仓库里）
+accounts/
+
+# 本地临时产物
+cdx_data.json.bak
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

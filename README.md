@@ -109,8 +109,10 @@ accounts/
 需要 Python 3.10+。
 
 ```bash
-pip install requests beautifulsoup4 lxml
+pip install requests beautifulsoup4
 ```
+
+> 解析统一走 `html.parser`，**不需要 lxml**。装了也无妨，只是不会被用到。
 
 ---
 
@@ -222,23 +224,24 @@ python ../../archive.py all
 | `gen-lists` | 生成 `_url_list.txt` / `_list_media.txt` |
 | `rebuild-index` | 重建 `_log/archive_index.json`（迁移 / 损坏修复） |
 
-每个 fetch 子命令都支持 `--retry [--file PATH]`，读取失败清单只重跑失败项。
+`fetch-html` / `fetch-media` / `fetch-avatars` 支持 `--retry [--file PATH]`，读取失败清单只重跑失败项。`fetch-image` / `fetch-video` 是窄版本，没有 `--retry`，重试请走 `retry --image-failed` / `retry --video-failed`。
 
 ---
 
 ### `fetch-cdx`
 
 ```bash
-python archive.py fetch-cdx {USERNAME} [--from YYYYMMDD] [--to YYYYMMDD] [--no-collapse-digest]
+python archive.py fetch-cdx {USERNAME} [--from YYYYMMDDhhmmss] [--to YYYYMMDDhhmmss] [--collapse-digest] [--force]
 ```
 
 查询 Wayback Machine CDX API，获取账号所有推文快照的清单，写入 `cdx_data.json`。
 
 | 参数 | 说明 |
 | --- | --- |
-| `--from YYYYMMDD` | 只抓指定日期之后的快照 |
-| `--to YYYYMMDD` | 只抓指定日期之前的快照 |
-| `--no-collapse-digest` | 不对相同内容的快照去重（默认去重） |
+| `--from YYYYMMDDhhmmss` | 只要这个时间点之后的快照（注意是 14 位完整时间戳） |
+| `--to YYYYMMDDhhmmss` | 只要这个时间点之前的快照 |
+| `--collapse-digest` | 按 digest 去重，同内容多版本只保留一条（默认**不**去重） |
+| `--force` | 覆盖已有 `cdx_data.json` 时不生成 `.bak` 备份 |
 
 ---
 
@@ -425,27 +428,36 @@ python archive.py rebuild-index
 
 提供三个 workflow 文件，fork 对应账号的仓库后开箱即用。
 
+> 三个 workflow 都在运行时从外部 URL 拉取 `archive.py`（默认 `https://raw.githubusercontent.com/sjshb57/Test/main/archive.py`，这是给 CI 用的调优副本：更高并发、更短超时）。想换成别的版本，在仓库 Variables 里设 `ARCHIVE_PY_URL` 即可；如果账号仓库根目录自带 `archive.py`，则优先用本地那份。
+
 ### `setup.yml` — 首次建档
 
-手动触发（`workflow_dispatch`），分两阶段：
+手动触发（`workflow_dispatch`），串行三个 job：
 
-1. **第一阶段**：`fetch-html` → `build-index` → 推送（纯文字版，快速上线 Pages）
-2. **第二阶段**：`fetch-media` → retry × 3 → `clean-html` → `build-index` → 推送
+1. **build-html-image**：`fetch-cdx` → `fetch-html` → `fetch-image` → `clean-html` → `build-index` → 推送（纯文字+图片版，先让 Pages 上线）
+2. **build-video**：`fetch-video` → `clean-html --force` → 分批推送（每批约 800MB，规避大 pack 推送 500）
+3. **build-avatar**：`fetch-avatars` → `clean-html --force` → `build-index` → 推送（收尾）
 
-### `update.yml` — 每周增量
+收尾阶段可选地派发一次 `update.yml`（`from_setup=true`），需要配置 `DISPATCH_TOKEN` 且 workflow 具备 `actions: write` 权限。
 
-每周日 UTC 02:00（北京时间周日 10:00）自动触发，也可手动触发：
+### `update.yml` — 增量更新（手动触发）
+
+**当前版本没有 `schedule`，只支持 `workflow_dispatch` 手动触发**（历史版本曾有每周日 UTC 02:00 的 cron，已被移除）。执行链：
 
 ```
-fetch-cdx → fetch-html → fetch-media → retry(failed) → clean-html → build-index → push
+fetch-cdx → fetch-html → fetch-image → retry --image-failed → clean-html --force → push
+→ fetch-video → retry --video-failed → clean-html --force → push
+→ fetch-avatars → retry --avatar-failed → clean-html --force → build-index → push
 ```
 
 支持两个输入参数：
 
 | 参数 | 说明 |
 | --- | --- |
-| `from_setup` | 由首次建档链式触发，跑完后自动接力全量重试 |
+| `from_setup` | 由首次建档链式触发，跑完后自动派发 `retry_all.yml`（需要 `DISPATCH_TOKEN`） |
 | `only_index` | 仅重建索引：跳过所有抓取，只跑 `build-index`。改完置顶或资料后用它快速生效，几十秒完成 |
+
+> 想恢复定时增量，在 `update.yml` 的 `on:` 下加回 `schedule:` + `- cron: '0 2 * * 0'` 即可。
 
 ### `retry_all.yml` — 全量重试（手动触发）
 
@@ -456,7 +468,7 @@ retry --image-failed-all / --video-failed-all / --avatar-failed-all
 → clean-html → build-index → push
 ```
 
-**仓库名即用户名**：workflow 自动从仓库名读取 Twitter/X 用户名，无需任何配置。
+**账号列表来源**：`update.yml` / `retry_all.yml` 优先扫描 `accounts/` 下含 `wayback_snapshots` 的子目录；扫不到才回退用仓库名当用户名（`setup.yml` 与 `retry_all.yml` 还支持可选的 `accounts.txt`，一行一个账号，`#` 开头为注释）。
 
 ---
 

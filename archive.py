@@ -41,7 +41,8 @@ archive.py — IncandescenceReader 一体化存档工具
   python ../../archive.py dedup [--execute] [--backup] [--delete-orphans]
   python ../../archive.py gen-lists
 
-每个 fetch 子命令都支持 --retry [--file PATH]，读取失败清单只重跑失败项。
+fetch-html / fetch-media / fetch-avatars 支持 --retry [--file PATH]，读取失败清单只重跑失败项；
+fetch-image / fetch-video 是窄版本，不提供 --retry，重试请用 retry --image-failed / --video-failed。
 """
 from __future__ import annotations
 
@@ -185,9 +186,28 @@ _print_lock    = threading.Lock()
 _session_local = threading.local()
 
 
+def _configure_stdio() -> None:
+    """让控制台在编码受限时降级输出，而不是抛 UnicodeEncodeError。
+
+    Windows 下 stdout 被重定向（或控制台代码页是 GBK）时，打印 ✓ / ✗ / ⚠ / →
+    会直接抛 UnicodeEncodeError 并把整个任务中断。这里统一改成 errors="replace"，
+    保证日志能打完、任务能跑完。
+    """
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(errors="replace")
+        except (AttributeError, ValueError, OSError):
+            pass
+
+
 def safe_print(msg: str) -> None:
     with _print_lock:
-        print(msg, flush=True)
+        try:
+            print(msg, flush=True)
+        except UnicodeEncodeError:
+            # 兜底：当前编码表达不了这个字符，降级成可编码的替代字符
+            enc = getattr(sys.stdout, "encoding", None) or "ascii"
+            print(str(msg).encode(enc, "replace").decode(enc, "replace"), flush=True)
 
 
 def get_session() -> requests.Session:
@@ -208,8 +228,7 @@ def ensure_output_dirs() -> None:
     for path in ALL_LOG_TXT_FILES:
         if not os.path.exists(path):
             try:
-                with open(path, "w", encoding="utf-8") as f:
-                    pass  # 创建空文件
+                open(path, "w", encoding="utf-8").close()  # 创建空文件
             except OSError:
                 pass
 
@@ -404,7 +423,7 @@ def load_archive_index() -> dict:
             try:
                 os.rename(ARCHIVE_INDEX_FILE, backup)
                 safe_print(f"[archive_index] 文件损坏（{e}），已备份为 {backup}")
-                safe_print(f"[archive_index] 建议跑 'archive.py rebuild-index' 重建")
+                safe_print("[archive_index] 建议跑 'archive.py rebuild-index' 重建")
             except OSError:
                 pass
             _archive_index_data = _make_empty_archive_index()
@@ -475,7 +494,7 @@ def install_sigint_handler() -> None:
             safe_print(f"[archive] 状态保存失败：{e}")
         else:
             safe_print(f"[archive] 状态已保存到 {ARCHIVE_INDEX_FILE}")
-            safe_print(f"[archive] 可以下次跑相同命令接着继续")
+            safe_print("[archive] 可以下次跑相同命令接着继续")
         sys.exit(130)
     try:
         signal.signal(signal.SIGINT, _on_sigint)
@@ -724,7 +743,6 @@ def set_status(kind: str, key: str, new_status: str,
     with _archive_index_lock:
         coll = idx.setdefault(kind, {})
         rec = coll.setdefault(key, {})
-        old_status = rec.get("status")
         rec["status"] = new_status
         rec["last_updated"] = _now_iso()
         if reason:
@@ -2055,7 +2073,7 @@ def cmd_fetch_media(args: argparse.Namespace) -> int:
 
     # 2.5 扫待处理 JSON 建立反向索引（URL → JSON 引用关系）
     #     这一步让 retry 时 URL 状态变化能反向更新所属 JSON 状态
-    safe_print(f"  建立 archive_index 反向索引中...")
+    safe_print("  建立 archive_index 反向索引中...")
     indexed = 0
     for jf in to_run:
         path = os.path.join(JSON_DIR, jf)
@@ -2183,9 +2201,8 @@ def cmd_fetch_media(args: argparse.Namespace) -> int:
         for i, future in enumerate(as_completed(future_map), 1):
             jf = future_map[future]
             try:
-                _, ok, stats = future.result()
+                _, _, stats = future.result()
             except Exception as e:
-                ok = False
                 stats = {"error": f"未捕获：{type(e).__name__}: {e}"}
             tag = f"[{i}/{len(to_run)}]"
             with lock:
@@ -3104,13 +3121,12 @@ def _bi_extract_from_html_fallback(html_text: str, fname: str) -> dict:
 # ── 子命令: retry / rebuild-index ───────────────────────────────────────────
 # ============================================================================
 #
-# retry  共 12 个子选项：
+# retry  共 10 个子选项：
 #   --image-failed / --image-failed-all
 #   --video-failed / --video-failed-all
 #   --avatar-failed / --avatar-failed-all
 #   --media-failed / --media-failed-all
 #   --html-failed / --html-failed-all
-#   --clean-failed / --clean-failed-all
 #
 # rebuild-index  重建 archive_index.json（适合迁移 / 损坏修复）
 # ============================================================================
@@ -3663,6 +3679,7 @@ def cmd_build_index(args: argparse.Namespace) -> int:
 
         json_fname = os.path.splitext(fname)[0] + ".json"
         json_path  = os.path.join(JSON_DIR, json_fname)
+        json_data: dict | None = None
 
         if os.path.exists(json_path):
             with open(json_path, encoding="utf-8") as jf:
@@ -3936,7 +3953,6 @@ def _update_html_redirects(redirects: list[tuple[str, str, str]], backup: bool) 
                 content = f.read()
         except Exception:
             continue
-        orig = content
         local_replaces = 0
         for pat, rep in compiled:
             content, n = pat.subn(rep, content)
@@ -3972,7 +3988,7 @@ def cmd_dedup(args: argparse.Namespace) -> int:
     av_keep,  av_remove,  av_redir  = _decide_keep_largest(av_groups)
 
     # 报告
-    print("\n══ 去重分析报告 ══\n")
+    safe_print("\n══ 去重分析报告 ══\n")
 
     def report_section(title: str, files: list, groups: dict, remove_set: set,
                        unparsed: list[str]) -> None:
@@ -4012,12 +4028,12 @@ def cmd_dedup(args: argparse.Namespace) -> int:
     orphan_avs  = collect_orphans(avatar_files, "avatar", set(av_keep.values()),  av_remove)
 
     if args.delete_orphans:
-        safe_print(f"\n  孤儿（启用 --delete-orphans）：")
+        safe_print("\n  孤儿（启用 --delete-orphans）：")
         safe_print(f"    图片：{len(orphan_imgs)}（{_format_size(sum(s for _,s in orphan_imgs))}）")
         safe_print(f"    视频：{len(orphan_vids)}（{_format_size(sum(s for _,s in orphan_vids))}）")
         safe_print(f"    头像：{len(orphan_avs)}（{_format_size(sum(s for _,s in orphan_avs))}）")
     else:
-        safe_print(f"\n  孤儿（仅分析，未启用 --delete-orphans）：")
+        safe_print("\n  孤儿（仅分析，未启用 --delete-orphans）：")
         safe_print(f"    图片：{len(orphan_imgs)}  视频：{len(orphan_vids)}  头像：{len(orphan_avs)}")
 
     if not args.execute:
@@ -4133,8 +4149,8 @@ def cmd_gen_lists(args: argparse.Namespace) -> int:
             safe_print(f"    - {s}")
         if len(skipped) > 5:
             safe_print(f"    ... 还有 {len(skipped) - 5} 个")
-    safe_print(f"")
-    safe_print(f"输出：")
+    safe_print("")
+    safe_print("输出：")
     safe_print(f"  {MEDIA_LIST_FILE}  ({len(media_lines)} 行)")
     safe_print(f"  {URL_LIST_FILE}    ({len(url_lines)} 行)")
     return 0
@@ -4889,7 +4905,7 @@ def cmd_convert(args: argparse.Namespace) -> int:
         # 简单数组格式（用户自己整理过的）
         snapshots = snap_data
     if not snapshots:
-        safe_print(f"[convert] snapshots.json 里没有快照条目")
+        safe_print("[convert] snapshots.json 里没有快照条目")
         return 1
     safe_print(f"[convert] user = @{user or '(未指定)'}")
     safe_print(f"[convert] 快照条数：{len(snapshots)}")
@@ -4905,7 +4921,7 @@ def cmd_convert(args: argparse.Namespace) -> int:
         except Exception as e:
             safe_print(f"[convert] media_index.json 解析失败：{e}")
     else:
-        safe_print(f"[convert] media_index.json 不存在，跳过媒体复制")
+        safe_print("[convert] media_index.json 不存在，跳过媒体复制")
 
     src_json_dir = os.path.join(assets_dir, "json")
 
@@ -4944,7 +4960,7 @@ def cmd_convert(args: argparse.Namespace) -> int:
 
     # 5. 从所有复制完的 JSON 反扫，建立 media URL → 最早 timestamp 的映射，
     #    同时建立 profile_pid → user.id 映射（私密账号场景下，avatar 用 user.id 命名）。
-    safe_print(f"[convert] 扫描 JSON 建立媒体 URL → timestamp / profile_pid → user.id 映射...")
+    safe_print("[convert] 扫描 JSON 建立媒体 URL → timestamp / profile_pid → user.id 映射...")
     media_url_to_ts: dict[str, str] = {}
     profile_pid_to_user_id: dict[str, str] = {}
 
@@ -5060,7 +5076,7 @@ def cmd_convert(args: argparse.Namespace) -> int:
                 if _safe_copy(src, dst):
                     copied_img += 1
 
-    safe_print(f"[convert] 完成：")
+    safe_print("[convert] 完成：")
     safe_print(f"  json:   {copied_json}")
     safe_print(f"  image:  {copied_img}")
     safe_print(f"  video:  {copied_vid}")
@@ -5073,10 +5089,10 @@ def cmd_convert(args: argparse.Namespace) -> int:
         safe_print(f"  跳过其它：{skipped_other}")
 
     # 自动建立 archive_index（把本地已存在的媒体登记为 done）
-    safe_print(f"\n[convert] 自动建立 archive_index.json...")
+    safe_print("\n[convert] 自动建立 archive_index.json...")
     cmd_rebuild_index(argparse.Namespace())
 
-    safe_print(f"\n后续：")
+    safe_print("\n后续：")
     safe_print(f"  python {os.path.relpath(sys.argv[0])} render-html")
     safe_print(f"  python {os.path.relpath(sys.argv[0])} fetch-media   # 补缺头像/图等")
     safe_print(f"  python {os.path.relpath(sys.argv[0])} build-index")
@@ -5148,7 +5164,7 @@ def cmd_fetch_cdx(args: argparse.Namespace) -> int:
         return 1
 
     if not isinstance(rows, list) or len(rows) < 1:
-        safe_print(f"[fetch-cdx] CDX 返回为空（账号可能没有归档）")
+        safe_print("[fetch-cdx] CDX 返回为空（账号可能没有归档）")
         return 1
 
     # 备份已有的 cdx_data.json
@@ -5612,7 +5628,6 @@ def _render_one_html(td: dict, includes: dict, own_username_hint: str = "") -> s
     ref_blocks: list[str] = []
     for ref in td.get("referenced_tweets", []) or []:
         rid = str(ref.get("id") or "")
-        rtype = ref.get("type") or ""
         if not rid:
             continue
         rt = extra_tweets.get(rid)
@@ -5923,8 +5938,8 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("all", help="一把梭：fetch-html → fetch-media → clean-html → build-index")
     p.set_defaults(func=cmd_all)
 
-    # retry  ★ 新子命令：12 个子选项
-    p = sub.add_parser("retry", help="重试失败项（共 12 个子选项 --xxx-failed[-all]）")
+    # retry  ★ 新子命令：10 个子选项
+    p = sub.add_parser("retry", help="重试失败项（共 10 个子选项 --xxx-failed[-all]）")
     g = p.add_argument_group("重试目标（互斥，只能选一个）")
     g.add_argument("--image-failed",      action="store_true", dest="image_failed",
                    help="重试 _log/image_failed.txt 里的图片 URL（可救失败）")
@@ -5957,6 +5972,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    _configure_stdio()
     parser = build_parser()
     args = parser.parse_args(argv)
     try:

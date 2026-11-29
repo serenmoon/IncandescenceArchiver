@@ -1,5 +1,15 @@
 name: 首次建档
 
+# archive.py 下载地址：优先用仓库里自带的 archive.py；否则用这个 URL。
+# 想换版本，在仓库 Settings → Variables 里设 ARCHIVE_PY_URL 即可。
+env:
+  ARCHIVE_PY_URL: ${{ vars.ARCHIVE_PY_URL }}
+
+# 同一时间只跑一个，避免多个 workflow 并发 git push 互相打架
+concurrency:
+  group: archive-data
+  cancel-in-progress: false
+
 on:
   workflow_dispatch:
     inputs:
@@ -17,6 +27,7 @@ jobs:
       TWITTER_PROXY_BASE: ${{ secrets.TWITTER_PROXY_BASE }}
     permissions:
       contents: write
+      pages: write      # 本 job 末尾要调 Pages API 开启站点
 
     steps:
       - name: 检出仓库
@@ -33,9 +44,16 @@ jobs:
           echo "owner=$OWNER"         >> $GITHUB_OUTPUT
           echo "repo=$REPO"           >> $GITHUB_OUTPUT
           echo "pages_url=$PAGES_URL" >> $GITHUB_OUTPUT
-          if [ -f "accounts.txt" ]; then
+          # 优先扫描 accounts/ 下含 wayback_snapshots 的子目录；扫不到再回退 accounts.txt > 仓库名
+          # 注意结尾的 || true：最后一个目录不含 wayback_snapshots 时 while 返回 1，
+          # 在 bash -e 下会让整个赋值失败并中止步骤，导致下面的回退逻辑跑不到。
+          ACCOUNTS=$(ls -1 accounts 2>/dev/null | while IFS= read -r name; do
+            if [ -d "accounts/${name}/wayback_snapshots" ]; then echo "${name}"; fi
+          done || true)
+          if [ -z "$ACCOUNTS" ] && [ -f "accounts.txt" ]; then
             ACCOUNTS=$(grep -v '^#' accounts.txt | grep -v '^$')
-          else
+          fi
+          if [ -z "$ACCOUNTS" ]; then
             ACCOUNTS="$REPO"
           fi
           echo "accounts<<EOF" >> $GITHUB_OUTPUT
@@ -43,14 +61,22 @@ jobs:
           echo "EOF"           >> $GITHUB_OUTPUT
 
       - name: 安装依赖
-        run: pip install requests beautifulsoup4 lxml
+        run: pip install requests beautifulsoup4
 
       - name: 拉取最新脚本与模板
         run: |
-          curl -fsSL "https://raw.githubusercontent.com/sjshb57/Test/main/archive.py" \
-            -o /tmp/archive.py
-          curl -fsSL "https://raw.githubusercontent.com/sjshb57/Test/main/index.html" \
-            -o index.html || true
+          # 优先用账号仓库自带的 archive.py；没有才拉 CI 调优副本（可用 ARCHIVE_PY_URL 覆盖）
+          if [ -f archive.py ]; then
+            cp archive.py /tmp/archive.py
+          else
+            curl -fsSL "${ARCHIVE_PY_URL:-https://raw.githubusercontent.com/sjshb57/Test/main/archive.py}" \
+              -o /tmp/archive.py
+          fi
+          # index.html 是 Pages 的入口：下载失败要让整个 job 红掉，而不是静默跳过
+          if ! curl -fsSL "https://raw.githubusercontent.com/sjshb57/Test/main/index.html" -o index.html; then
+            echo "::error::下载 index.html 失败，Pages 站点将没有入口页"
+            exit 1
+          fi
           curl -fsSL "https://raw.githubusercontent.com/sjshb57/Test/main/.nojekyll" \
             -o .nojekyll || touch .nojekyll
 
@@ -79,45 +105,39 @@ jobs:
           SINCE="${{ github.event.inputs.since }}"
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
-            cd accounts/${U}
             if [ -n "$SINCE" ]; then
-              python3 /tmp/archive.py fetch-cdx "$U" --from "$SINCE" || true
+              ( cd "accounts/${U}" && python3 /tmp/archive.py fetch-cdx "$U" --from "$SINCE" ) || true
             else
-              python3 /tmp/archive.py fetch-cdx "$U" || true
+              ( cd "accounts/${U}" && python3 /tmp/archive.py fetch-cdx "$U" ) || true
             fi
-            cd ../..
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: fetch-html
         run: |
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
-            cd accounts/${U} && python3 /tmp/archive.py fetch-html || true
-            cd ../..
+            ( cd "accounts/${U}" && python3 /tmp/archive.py fetch-html ) || true
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: fetch-image
         run: |
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
-            cd accounts/${U} && python3 /tmp/archive.py fetch-image || true
-            cd ../..
+            ( cd "accounts/${U}" && python3 /tmp/archive.py fetch-image ) || true
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: clean-html
         run: |
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
-            cd accounts/${U} && python3 /tmp/archive.py clean-html || true
-            cd ../..
+            ( cd "accounts/${U}" && python3 /tmp/archive.py clean-html ) || true
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: build-index（第一阶段）
         run: |
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
-            cd accounts/${U} && python3 /tmp/archive.py build-index || true
-            cd ../..
+            ( cd "accounts/${U}" && python3 /tmp/archive.py build-index ) || true
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: 生成 README
@@ -138,11 +158,13 @@ jobs:
             size=$(stat -c%s "$f" 2>/dev/null || echo 0)
             if [ "$size" -gt 104857600 ]; then
               git rm --cached "$f"
+              grep -qxF "$f" .gitignore 2>/dev/null || echo "$f" >> .gitignore
             fi
           done
           git diff --cached --quiet && echo "无新内容" && exit 0
           COUNT=$(git diff --cached --numstat | wc -l)
           git commit -m "🗂️ 首次建档 HTML+图片 (+${COUNT} 文件) [skip ci]"
+          git pull --rebase --autostash origin main || true
           git push
 
       - name: 开启 GitHub Pages
@@ -178,36 +200,47 @@ jobs:
       - name: 读取账号列表
         id: info
         run: |
-          REPO=$(echo "${{ github.repository }}" | cut -d'/' -f2)
-          if [ -f "accounts.txt" ]; then
+          # 优先扫描 accounts/ 下含 wayback_snapshots 的子目录 = 真实账号列表
+          # 扫不到（首次建档前）再回退：accounts.txt > 仓库名
+          # 注意结尾的 || true：最后一个目录不含 wayback_snapshots 时 while 返回 1，
+          # 在 bash -e 下会让整个赋值失败并中止步骤，导致下面的回退逻辑跑不到。
+          ACCOUNTS=$(ls -1 accounts 2>/dev/null | while IFS= read -r name; do
+            if [ -d "accounts/${name}/wayback_snapshots" ]; then echo "${name}"; fi
+          done || true)
+          if [ -z "$ACCOUNTS" ] && [ -f "accounts.txt" ]; then
             ACCOUNTS=$(grep -v '^#' accounts.txt | grep -v '^$')
-          else
-            ACCOUNTS="$REPO"
+          fi
+          if [ -z "$ACCOUNTS" ]; then
+            ACCOUNTS=$(echo "${{ github.repository }}" | cut -d'/' -f2)
           fi
           echo "accounts<<EOF" >> $GITHUB_OUTPUT
           echo "$ACCOUNTS"     >> $GITHUB_OUTPUT
           echo "EOF"           >> $GITHUB_OUTPUT
 
       - name: 安装依赖
-        run: pip install requests beautifulsoup4 lxml
+        run: pip install requests beautifulsoup4
 
       - name: 拉取最新 archive.py
-        run: curl -fsSL "https://raw.githubusercontent.com/sjshb57/Test/main/archive.py" -o /tmp/archive.py
+        run: |
+          # 优先用账号仓库里自带的 archive.py；没有才去拉 CI 调优副本（可用 ARCHIVE_PY_URL 覆盖）
+          if [ -f archive.py ]; then
+            cp archive.py /tmp/archive.py
+          else
+            curl -fsSL "${ARCHIVE_PY_URL:-https://raw.githubusercontent.com/sjshb57/Test/main/archive.py}" -o /tmp/archive.py
+          fi
 
       - name: fetch-video
         run: |
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
-            cd accounts/${U} && python3 /tmp/archive.py fetch-video || true
-            cd ../..
+            ( cd "accounts/${U}" && python3 /tmp/archive.py fetch-video ) || true
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: clean-html --force
         run: |
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
-            cd accounts/${U} && python3 /tmp/archive.py clean-html --force || true
-            cd ../..
+            ( cd "accounts/${U}" && python3 /tmp/archive.py clean-html --force ) || true
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: 推送（分批，避免单次 pack 过大导致 HTTP 500）
@@ -221,6 +254,7 @@ jobs:
 
           push_with_retry () {
             for i in 1 2 3 4 5; do
+              git pull --rebase --autostash origin main || true
               git push && return 0
               echo "  [推送失败 第 ${i}/5 次，等 $((i*15))s 重试]"
               sleep $((i*15))
@@ -266,6 +300,7 @@ jobs:
       TWITTER_PROXY_BASE: ${{ secrets.TWITTER_PROXY_BASE }}
     permissions:
       contents: write
+      actions: write   # 收尾时要派发 update.yml，缺这个权限会 403
 
     steps:
       - name: 检出仓库（拉最新）
@@ -279,10 +314,18 @@ jobs:
         run: |
           OWNER=$(echo "${{ github.repository }}" | cut -d'/' -f1)
           REPO=$(echo "${{ github.repository }}" | cut -d'/' -f2)
-          if [ -f "accounts.txt" ]; then
+          # 优先扫描 accounts/ 下含 wayback_snapshots 的子目录 = 真实账号列表
+          # 扫不到（首次建档前）再回退：accounts.txt > 仓库名
+          # 注意结尾的 || true：最后一个目录不含 wayback_snapshots 时 while 返回 1，
+          # 在 bash -e 下会让整个赋值失败并中止步骤，导致下面的回退逻辑跑不到。
+          ACCOUNTS=$(ls -1 accounts 2>/dev/null | while IFS= read -r name; do
+            if [ -d "accounts/${name}/wayback_snapshots" ]; then echo "${name}"; fi
+          done || true)
+          if [ -z "$ACCOUNTS" ] && [ -f "accounts.txt" ]; then
             ACCOUNTS=$(grep -v '^#' accounts.txt | grep -v '^$')
-          else
-            ACCOUNTS="$REPO"
+          fi
+          if [ -z "$ACCOUNTS" ]; then
+            ACCOUNTS=$(echo "${{ github.repository }}" | cut -d'/' -f2)
           fi
           echo "accounts<<EOF" >> $GITHUB_OUTPUT
           echo "$ACCOUNTS"     >> $GITHUB_OUTPUT
@@ -290,33 +333,36 @@ jobs:
           echo "pages_url=https://${OWNER}.github.io/${REPO}/" >> $GITHUB_OUTPUT
 
       - name: 安装依赖
-        run: pip install requests beautifulsoup4 lxml
+        run: pip install requests beautifulsoup4
 
       - name: 拉取最新 archive.py
-        run: curl -fsSL "https://raw.githubusercontent.com/sjshb57/Test/main/archive.py" -o /tmp/archive.py
+        run: |
+          # 优先用账号仓库里自带的 archive.py；没有才去拉 CI 调优副本（可用 ARCHIVE_PY_URL 覆盖）
+          if [ -f archive.py ]; then
+            cp archive.py /tmp/archive.py
+          else
+            curl -fsSL "${ARCHIVE_PY_URL:-https://raw.githubusercontent.com/sjshb57/Test/main/archive.py}" -o /tmp/archive.py
+          fi
 
       - name: fetch-avatars
         run: |
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
-            cd accounts/${U} && python3 /tmp/archive.py fetch-avatars || true
-            cd ../..
+            ( cd "accounts/${U}" && python3 /tmp/archive.py fetch-avatars ) || true
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: clean-html --force
         run: |
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
-            cd accounts/${U} && python3 /tmp/archive.py clean-html --force || true
-            cd ../..
+            ( cd "accounts/${U}" && python3 /tmp/archive.py clean-html --force ) || true
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: build-index（最终）
         run: |
           while IFS= read -r U; do
             if [ -z "$U" ]; then continue; fi
-            cd accounts/${U} && python3 /tmp/archive.py build-index || true
-            cd ../..
+            ( cd "accounts/${U}" && python3 /tmp/archive.py build-index ) || true
           done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: 推送（完结）
@@ -324,13 +370,32 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
+          # GitHub 单文件硬限制 100MB：超大文件从索引里移除，并写进 .gitignore 防止下次再被 git add -A 加回来
           git diff --cached --name-only | while IFS= read -r f; do
             if [ ! -f "$f" ]; then continue; fi
             size=$(stat -c%s "$f" 2>/dev/null || echo 0)
-            if [ "$size" -gt 104857600 ]; then git rm --cached "$f"; fi
+            if [ "$size" -gt 104857600 ]; then
+              git rm --cached "$f"
+              grep -qxF "$f" .gitignore 2>/dev/null || echo "$f" >> .gitignore
+            fi
           done
+          git add -A .gitignore 2>/dev/null || true
           if git diff --cached --quiet; then echo "✅ 无新内容"; exit 0; fi
           COUNT=$(git diff --cached --numstat | wc -l)
           git commit -m "✅ 首次建档完成 (+${COUNT} 文件) [skip ci]"
+          git pull --rebase --autostash origin main || true
           git push
           echo "🔗 ${{ steps.info.outputs.pages_url }}"
+
+      - name: 链式触发增量更新（可选）
+        env:
+          GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+        run: |
+          if [ -z "${{ secrets.DISPATCH_TOKEN }}" ]; then
+            echo "::notice::未配置 DISPATCH_TOKEN，跳过链式触发 update.yml"
+            exit 0
+          fi
+          gh workflow run update.yml --repo "${{ github.repository }}" \
+            -f from_setup=true \
+            && echo "✅ 已触发增量更新" \
+            || echo "::warning::触发 update.yml 失败"
