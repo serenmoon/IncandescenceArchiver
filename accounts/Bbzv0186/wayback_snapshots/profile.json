@@ -1,10 +1,20 @@
 {
-  "name": "",
+  "name": "柠夏 🍥🏳️‍⚧️",
   "username": "@Bbzv0186",
-  "bio": "",
+  "bio": "生如夏花之绚烂，死如秋叶之静美 恋人：@shshu15528",
   "location": "",
-  "link": "",
+  "link": "https://bbzv.de5.net/",
   "avatar": "avatar/avatar.jpg",
   "banner": "avatar/1500x500.jpg",
-  "pinned": ""
+  "pinned": "",
+  "bio_entities": {
+    "mentions": [
+      {
+        "end": 30,
+        "start": 19,
+        "username": "shshu15528"
+      }
+    ]
+  },
+  "_avatar_source": "https://pbs.twimg.com/profile_images/2119763005525413888/HrCzxDnT_normal.jpg"
 }
