@@ -440,9 +440,12 @@ python archive.py rebuild-index
 
 收尾阶段可选地派发一次 `update.yml`（`from_setup=true`），需要配置 `DISPATCH_TOKEN` 且 workflow 具备 `actions: write` 权限。
 
-### `update.yml` — 增量更新（手动触发）
+### `update.yml` — 每天自动增量
 
-**当前版本没有 `schedule`，只支持 `workflow_dispatch` 手动触发**（历史版本曾有每周日 UTC 02:00 的 cron，已被移除）。执行链：
+**每天北京时间 00:00 自动触发**（`cron: '0 16 * * *'`，UTC 16:00 = 北京时间次日 00:00），也可手动触发。
+GitHub 的定时任务在高峰期可能延迟几分钟到半小时；仓库连续 60 天无提交时 GitHub 会自动暂停 schedule，提交一次即可恢复。
+
+执行链：
 
 ```
 fetch-cdx → fetch-html → fetch-image → retry --image-failed → clean-html --force → push
@@ -457,7 +460,7 @@ fetch-cdx → fetch-html → fetch-image → retry --image-failed → clean-html
 | `from_setup` | 由首次建档链式触发，跑完后自动派发 `retry_all.yml`（需要 `DISPATCH_TOKEN`） |
 | `only_index` | 仅重建索引：跳过所有抓取，只跑 `build-index`。改完置顶或资料后用它快速生效，几十秒完成 |
 
-> 想恢复定时增量，在 `update.yml` 的 `on:` 下加回 `schedule:` + `- cron: '0 2 * * 0'` 即可。
+> 想改成别的频率，直接改 `update.yml` 里 `schedule` 的 cron 表达式即可（注意 GitHub 用的是 **UTC**）。
 
 ### `retry_all.yml` — 全量重试（手动触发）
 
