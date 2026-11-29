@@ -144,9 +144,20 @@ jobs:
         run: |
           OWNER=${{ steps.info.outputs.owner }}
           REPO=${{ steps.info.outputs.repo }}
+          # 多账号时用第一个账号名做标题，并列出全部账号
+          FIRST=$(echo "${{ steps.info.outputs.accounts }}" | head -1)
           curl -fsSL "https://raw.githubusercontent.com/sjshb57/Test/main/README.template.md" \
             -o README.md 2>/dev/null || echo "# 推文存档" > README.md
-          sed -i "s/{USERNAME}/${REPO}/g; s/{OWNER}/${OWNER}/g" README.md
+          sed -i "s/{USERNAME}/${FIRST}/g; s/{OWNER}/${OWNER}/g" README.md
+          echo "" >> README.md
+          echo "---" >> README.md
+          echo "" >> README.md
+          echo "### 本仓库收录的账号" >> README.md
+          echo "" >> README.md
+          while IFS= read -r U; do
+            if [ -z "$U" ]; then continue; fi
+            echo "- [@${U}](https://twitter.com/${U})" >> README.md
+          done <<< "${{ steps.info.outputs.accounts }}"
 
       - name: 推送第一阶段
         run: |
@@ -164,7 +175,8 @@ jobs:
           git diff --cached --quiet && echo "无新内容" && exit 0
           COUNT=$(git diff --cached --numstat | wc -l)
           git commit -m "🗂️ 首次建档 HTML+图片 (+${COUNT} 文件) [skip ci]"
-          git pull --rebase --autostash origin main || true
+          # 先同步远端，避免 push 被拒；rebase 冲突时中止并保持工作区干净
+          git pull --rebase --autostash origin main || git rebase --abort 2>/dev/null || true
           git push
 
       - name: 开启 GitHub Pages
@@ -254,7 +266,7 @@ jobs:
 
           push_with_retry () {
             for i in 1 2 3 4 5; do
-              git pull --rebase --autostash origin main || true
+              git pull --rebase --autostash origin main || git rebase --abort 2>/dev/null || true
               git push && return 0
               echo "  [推送失败 第 ${i}/5 次，等 $((i*15))s 重试]"
               sleep $((i*15))
@@ -383,7 +395,8 @@ jobs:
           if git diff --cached --quiet; then echo "✅ 无新内容"; exit 0; fi
           COUNT=$(git diff --cached --numstat | wc -l)
           git commit -m "✅ 首次建档完成 (+${COUNT} 文件) [skip ci]"
-          git pull --rebase --autostash origin main || true
+          # 先同步远端，避免 push 被拒；rebase 冲突时中止并保持工作区干净
+          git pull --rebase --autostash origin main || git rebase --abort 2>/dev/null || true
           git push
           echo "🔗 ${{ steps.info.outputs.pages_url }}"
 
