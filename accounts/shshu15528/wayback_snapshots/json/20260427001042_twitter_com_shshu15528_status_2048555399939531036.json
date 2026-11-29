@@ -1,0 +1,198 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2048555399939531036",
+    "created_at": "2026-04-27T00:10:42.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-27T01:10:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2048555399939531036"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2033160782687731712",
+          "start": 3,
+          "username": "Shioochicqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2048555399939531036",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2048401366180417870",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Shioochicqwq: 假设你是一个顺直男，初中的时候认识了一个哥们，关系非常非常好，几乎是你最重要的朋友，即使是毕业了联系依旧非常紧密。\n然后在你17岁生日的时候他给你庆祝生日，却突然告诉你:“其实我是跨女，我喜欢你”，你得知她原来已经吃糖一年并且还暗恋你一年了，…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2048555399939531036",
+        "created_at": "2026-04-27T00:10:42.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-27T01:10:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2048555399939531036"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2033160782687731712",
+              "start": 3,
+              "username": "Shioochicqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2048555399939531036",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2048401366180417870",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Shioochicqwq: 假设你是一个顺直男，初中的时候认识了一个哥们，关系非常非常好，几乎是你最重要的朋友，即使是毕业了联系依旧非常紧密。\n然后在你17岁生日的时候他给你庆祝生日，却突然告诉你:“其实我是跨女，我喜欢你”，你得知她原来已经吃糖一年并且还暗恋你一年了，…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2033160782687731712",
+        "conversation_id": "2048401366180417870",
+        "created_at": "2026-04-26T13:58:37.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-26T14:58:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2048401366180417870"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2048401366180417870",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 22786,
+          "like_count": 177,
+          "quote_count": 7,
+          "reply_count": 98,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "假设你是一个顺直男，初中的时候认识了一个哥们，关系非常非常好，几乎是你最重要的朋友，即使是毕业了联系依旧非常紧密。\n然后在你17岁生日的时候他给你庆祝生日，却突然告诉你:“其实我是跨女，我喜欢你”，你得知她原来已经吃糖一年并且还暗恋你一年了，你会怎么办?"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "",
+        "id": "2024429427975974912",
+        "name": "🇺🇸🇹🇼🇨🇦Dorian🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045072345946341376/DsS-k34z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 32,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 18
+        },
+        "username": "shshu15528",
+        "verified": false
+      },
+      {
+        "created_at": "2026-03-15T12:38:12.000Z",
+        "description": "#蓝v互关｜小证含糖半家长党｜生产日期2009.4.8｜hrt2025.7.20🍥｜小证2026.1.17｜choose life?！｜主页请看亮点",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 0,
+                "tag": "蓝v互关"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/shioochic",
+                "end": 23,
+                "expanded_url": "https://ngl.link/shioochic",
+                "start": 0,
+                "url": "https://t.co/MWqehqtsm2"
+              }
+            ]
+          }
+        },
+        "id": "2033160782687731712",
+        "location": "广州",
+        "name": "汐落_shio",
+        "pinned_tweet_id": "2047250658261442860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033161267213697024/nZfuP7C9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1727,
+          "following_count": 1279,
+          "like_count": 3262,
+          "listed_count": 1,
+          "media_count": 285,
+          "tweet_count": 1997
+        },
+        "url": "https://t.co/MWqehqtsm2",
+        "username": "Shioochicqwq",
+        "verified": true
+      }
+    ]
+  }
+}

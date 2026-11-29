@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2093957275090321408",
+        "3_2093957287018938368",
+        "3_2093957300063182848"
+      ]
+    },
+    "author_id": "2024429427975974912",
+    "conversation_id": "2093957309995114960",
+    "created_at": "2026-08-30T07:01:41.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-08-30T08:01:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2093957309995114960"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4AnxRzuNen",
+          "end": 27,
+          "expanded_url": "https://x.com/shshu15528/status/2093957309995114960/photo/1",
+          "media_key": "3_2093957275090321408",
+          "start": 4,
+          "url": "https://t.co/4AnxRzuNen"
+        },
+        {
+          "display_url": "pic.x.com/4AnxRzuNen",
+          "end": 27,
+          "expanded_url": "https://x.com/shshu15528/status/2093957309995114960/photo/1",
+          "media_key": "3_2093957287018938368",
+          "start": 4,
+          "url": "https://t.co/4AnxRzuNen"
+        },
+        {
+          "display_url": "pic.x.com/4AnxRzuNen",
+          "end": 27,
+          "expanded_url": "https://x.com/shshu15528/status/2093957309995114960/photo/1",
+          "media_key": "3_2093957300063182848",
+          "start": 4,
+          "url": "https://t.co/4AnxRzuNen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2093957309995114960",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2093957275090321408"
+      },
+      {
+        "media_key": "3_2093957287018938368"
+      },
+      {
+        "media_key": "3_2093957300063182848"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "😅😅😅 https://t.co/4AnxRzuNen"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2093957275090321408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQ87DCSagAAAfgj.jpg",
+        "width": 1160
+      },
+      {
+        "height": 2992,
+        "media_key": "3_2093957287018938368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQ87DuuawAArFsI.jpg",
+        "width": 1344
+      },
+      {
+        "height": 2992,
+        "media_key": "3_2093957300063182848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQ87EfUaIAAf9Ft.jpg",
+        "width": 1344
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2093957275090321408",
+            "3_2093957287018938368",
+            "3_2093957300063182848"
+          ]
+        },
+        "author_id": "2024429427975974912",
+        "conversation_id": "2093957309995114960",
+        "created_at": "2026-08-30T07:01:41.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-30T08:01:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2093957309995114960"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4AnxRzuNen",
+              "end": 27,
+              "expanded_url": "https://x.com/shshu15528/status/2093957309995114960/photo/1",
+              "media_key": "3_2093957275090321408",
+              "start": 4,
+              "url": "https://t.co/4AnxRzuNen"
+            },
+            {
+              "display_url": "pic.x.com/4AnxRzuNen",
+              "end": 27,
+              "expanded_url": "https://x.com/shshu15528/status/2093957309995114960/photo/1",
+              "media_key": "3_2093957287018938368",
+              "start": 4,
+              "url": "https://t.co/4AnxRzuNen"
+            },
+            {
+              "display_url": "pic.x.com/4AnxRzuNen",
+              "end": 27,
+              "expanded_url": "https://x.com/shshu15528/status/2093957309995114960/photo/1",
+              "media_key": "3_2093957300063182848",
+              "start": 4,
+              "url": "https://t.co/4AnxRzuNen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2093957309995114960",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2093957275090321408"
+          },
+          {
+            "media_key": "3_2093957287018938368"
+          },
+          {
+            "media_key": "3_2093957300063182848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "😅😅😅 https://t.co/4AnxRzuNen"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "一只xyn含糖3个月，，，同类互fo？喵~恋人：@Johnsprm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "Johnsprm"
+              }
+            ]
+          }
+        },
+        "id": "2024429427975974912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2093957309995114960",
+        "name": "Taro🏳️‍⚧️💜🍥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053239627679715328/z6eP9MUL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 57,
+          "like_count": 12,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 29
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

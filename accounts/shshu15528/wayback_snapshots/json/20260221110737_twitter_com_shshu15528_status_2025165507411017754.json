@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2024564193689817376",
+    "created_at": "2026-02-21T11:07:37.000Z",
+    "edit_controls": {
+      "editable_until": "2026-02-21T12:07:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2025165507411017754"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "481597044",
+          "start": 0,
+          "username": "Rickysseip"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2025165507411017754",
+    "in_reply_to_user_id": "481597044",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2024564193689817376",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rickysseip This is bad."
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 12133,
+        "height": 1280,
+        "media_key": "7_2024564160718327808",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2024564160718327808/pu/img/LBlDDWw6onEwUYBA.jpg",
+        "public_metrics": {
+          "view_count": 3344721
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2024564160718327808/pu/vid/avc1/320x568/F3bL6d53Zm0aZOIw.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2024564160718327808/pu/vid/avc1/480x852/_ADGCxuOzXGG_hTU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/2024564160718327808/pu/vid/avc1/720x1280/D75cOXJlilxnHk5L.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/2024564160718327808/pu/pl/6WK5LipsUE_2zU3q.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2024564193689817376",
+        "created_at": "2026-02-21T11:07:37.000Z",
+        "edit_controls": {
+          "editable_until": "2026-02-21T12:07:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2025165507411017754"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "481597044",
+              "start": 0,
+              "username": "Rickysseip"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2025165507411017754",
+        "in_reply_to_user_id": "481597044",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2024564193689817376",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rickysseip This is bad."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_2024564160718327808"
+          ]
+        },
+        "author_id": "481597044",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1002576732971384832",
+              "name": "Marvel Universe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "1002576732971384832",
+              "name": "Marvel Universe"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2024564193689817376",
+        "created_at": "2026-02-19T19:18:13.000Z",
+        "edit_controls": {
+          "editable_until": "2026-02-19T20:18:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2024564193689817376"
+        ],
+        "entities": {
+          "annotations": [
+            {
+              "end": 30,
+              "normalized_text": "Ghost Rider",
+              "probability": 0.948,
+              "start": 20,
+              "type": "Other"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EOLXHWSb8q",
+              "end": 59,
+              "expanded_url": "https://x.com/Rickysseip/status/2024564193689817376/video/1",
+              "media_key": "7_2024564160718327808",
+              "start": 36,
+              "url": "https://t.co/EOLXHWSb8q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2024564193689817376",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 819,
+          "impression_count": 5671194,
+          "like_count": 4500,
+          "quote_count": 56,
+          "reply_count": 704,
+          "retweet_count": 564
+        },
+        "reply_settings": "everyone",
+        "text": "He is cosplaying as Ghost Rider. 🔥💀 https://t.co/EOLXHWSb8q"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "",
+        "id": "2024429427975974912",
+        "name": "仕水🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024438345351516162/dGIxDfGB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 1,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 2
+        },
+        "username": "shshu15528",
+        "verified": false
+      },
+      {
+        "created_at": "2012-02-02T23:38:22.000Z",
+        "description": "Never say never regarding always and also eternally.",
+        "id": "481597044",
+        "name": "Ricky",
+        "pinned_tweet_id": "2024809772646838575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013973226402316288/qSKIzHcn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1121,
+          "following_count": 1331,
+          "like_count": 64,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 100
+        },
+        "username": "Rickysseip",
+        "verified": true
+      }
+    ]
+  }
+}

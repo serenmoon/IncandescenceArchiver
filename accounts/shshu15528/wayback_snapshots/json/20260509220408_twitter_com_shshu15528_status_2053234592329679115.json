@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2052526546716385566",
+    "created_at": "2026-05-09T22:04:08.000Z",
+    "edit_controls": {
+      "editable_until": "2026-05-09T23:04:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2053234592329679115"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2451393860",
+          "start": 0,
+          "username": "Bread4810"
+        },
+        {
+          "end": 25,
+          "id": "1611246341728120835",
+          "start": 11,
+          "username": "Aureliax17QwQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2053234592329679115",
+    "in_reply_to_user_id": "2451393860",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2052564335353016462",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Bread4810 @Aureliax17QwQ 老傻子"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2052526546716385566",
+        "created_at": "2026-05-09T22:04:08.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-09T23:04:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2053234592329679115"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2451393860",
+              "start": 0,
+              "username": "Bread4810"
+            },
+            {
+              "end": 25,
+              "id": "1611246341728120835",
+              "start": 11,
+              "username": "Aureliax17QwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2053234592329679115",
+        "in_reply_to_user_id": "2451393860",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2052564335353016462",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Bread4810 @Aureliax17QwQ 老傻子"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2451393860",
+        "conversation_id": "2052526546716385566",
+        "created_at": "2026-05-08T01:40:47.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-08T02:40:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2052564335353016462"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1611246341728120835",
+              "start": 0,
+              "username": "Aureliax17QwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2052564335353016462",
+        "in_reply_to_user_id": "1611246341728120835",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 962,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 17,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2052526546716385566",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aureliax17QwQ 什么丑东西，重开是应该的"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "",
+        "id": "2024429427975974912",
+        "name": "🇺🇸🇹🇼🇨🇦Dorian🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045072345946341376/DsS-k34z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 58,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 25
+        },
+        "username": "shshu15528",
+        "verified": false
+      },
+      {
+        "created_at": "2014-04-18T13:50:44.000Z",
+        "description": "A normal student.",
+        "id": "2451393860",
+        "location": "上海, 中华人民共和国",
+        "name": "BREAD",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1537228209141743616/dWHt_Vek_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 205,
+          "like_count": 54,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 76
+        },
+        "username": "Bread4810",
+        "verified": false
+      },
+      {
+        "created_at": "2023-01-06T06:20:59.000Z",
+        "description": "免费但失败的心理委员，欢迎聊天当树洞｜mtf｜06｜重抑｜INFP｜💊｜想倾诉或聊天可以找我说话｜聊天：https://t.co/kQa2nQ8PrH｜最爱的小孩@dnshu135734｜小号是@18nuun",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 81,
+                "username": "dnshu135734"
+              },
+              {
+                "end": 104,
+                "start": 97,
+                "username": "18nuun"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/dnshuiarueliax…",
+                "end": 75,
+                "expanded_url": "http://t.me/dnshuiarueliax17",
+                "start": 52,
+                "url": "https://t.co/kQa2nQ8PrH"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dnshu135734Aur…",
+                "end": 23,
+                "expanded_url": "http://t.me/dnshu135734Aureliax17",
+                "start": 0,
+                "url": "https://t.co/C02ir12u7z"
+              }
+            ]
+          }
+        },
+        "id": "1611246341728120835",
+        "location": "长安",
+        "name": "海月水母x17🍥",
+        "pinned_tweet_id": "2052021726804906174",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051429251736563712/4Jdu00ok_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2785,
+          "following_count": 678,
+          "like_count": 6615,
+          "listed_count": 6,
+          "media_count": 344,
+          "tweet_count": 2086
+        },
+        "url": "https://t.co/C02ir12u7z",
+        "username": "Aureliax17QwQ",
+        "verified": true
+      }
+    ]
+  }
+}

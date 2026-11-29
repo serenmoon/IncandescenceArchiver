@@ -1,0 +1,174 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2050708040568250539",
+    "created_at": "2026-05-02T22:44:31.000Z",
+    "edit_controls": {
+      "editable_until": "2026-05-02T23:44:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2050708040568250539"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1927618351733657600",
+          "start": 3,
+          "username": "BaiChuan202505"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2050708040568250539",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 358
+    },
+    "referenced_tweets": [
+      {
+        "id": "2049841485345165466",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @BaiChuan202505: 欢迎来到中推！\n迎接你的有：\n1.门槛女 \n2.药娘 \n3.福瑞 \n4.看黄楠 \n5.地雷女\n 6.od妹\n 7.福利姬 \n8.粉红\n 9.反贼\n 10.无脑批 \n11.负能批\n 12.海外成功人士\n 13.润哥 \n14.自杀者 \n15.…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2050708040568250539",
+        "created_at": "2026-05-02T22:44:31.000Z",
+        "edit_controls": {
+          "editable_until": "2026-05-02T23:44:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2050708040568250539"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1927618351733657600",
+              "start": 3,
+              "username": "BaiChuan202505"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2050708040568250539",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 358
+        },
+        "referenced_tweets": [
+          {
+            "id": "2049841485345165466",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @BaiChuan202505: 欢迎来到中推！\n迎接你的有：\n1.门槛女 \n2.药娘 \n3.福瑞 \n4.看黄楠 \n5.地雷女\n 6.od妹\n 7.福利姬 \n8.粉红\n 9.反贼\n 10.无脑批 \n11.负能批\n 12.海外成功人士\n 13.润哥 \n14.自杀者 \n15.…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1927618351733657600",
+        "conversation_id": "2049841485345165466",
+        "created_at": "2026-04-30T13:21:08.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-30T14:21:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2049841485345165466"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2049841485345165466",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 418,
+          "impression_count": 316838,
+          "like_count": 4451,
+          "quote_count": 27,
+          "reply_count": 937,
+          "retweet_count": 358
+        },
+        "reply_settings": "everyone",
+        "text": "欢迎来到中推！\n迎接你的有：\n1.门槛女 \n2.药娘 \n3.福瑞 \n4.看黄楠 \n5.地雷女\n 6.od妹\n 7.福利姬 \n8.粉红\n 9.反贼\n 10.无脑批 \n11.负能批\n 12.海外成功人士\n 13.润哥 \n14.自杀者 \n15.董学代师 \n16.ADHD者\n 17.药商 \n18.烟代\n 19.梗图bot \n20.往左\n 21.毛左\n ............ \n欢迎补充"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "",
+        "id": "2024429427975974912",
+        "name": "🇺🇸🇹🇼🇨🇦Dorian🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2045072345946341376/DsS-k34z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 57,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 22
+        },
+        "username": "shshu15528",
+        "verified": false
+      },
+      {
+        "created_at": "2025-05-28T06:50:22.000Z",
+        "description": "长的凶，说话刻薄，xp奇怪",
+        "id": "1927618351733657600",
+        "name": "不善言辞",
+        "pinned_tweet_id": "2021877312044900630",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1927665929279967232/LYNDsqkz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 832,
+          "following_count": 2628,
+          "like_count": 434,
+          "listed_count": 2,
+          "media_count": 33,
+          "tweet_count": 369
+        },
+        "username": "BaiChuan202505",
+        "verified": false
+      }
+    ]
+  }
+}

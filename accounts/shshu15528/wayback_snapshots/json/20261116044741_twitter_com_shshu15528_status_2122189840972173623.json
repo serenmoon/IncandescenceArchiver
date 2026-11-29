@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2122189840972173623",
+    "created_at": "2026-11-16T04:47:41.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:47:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122189840972173623"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1991787493457555456",
+          "start": 3,
+          "username": "shanaBE_Ads"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122189840972173623",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121179948505604126",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shanaBE_Ads: 你所不知道的新遊戲\n\n要試玩一下嗎？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2122189840972173623",
+        "created_at": "2026-11-16T04:47:41.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:47:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122189840972173623"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1991787493457555456",
+              "start": 3,
+              "username": "shanaBE_Ads"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122189840972173623",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121179948505604126",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shanaBE_Ads: 你所不知道的新遊戲\n\n要試玩一下嗎？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1991787493457555456",
+        "conversation_id": "2121179948505604126",
+        "created_at": "2026-11-13T09:54:43.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:54:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121179948505604126"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121179948505604126",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 325560,
+          "like_count": 63,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "你所不知道的新遊戲\n\n要試玩一下嗎？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "恋人@Bbzv0186 家长党/含糖一年/双向/进过精卫戒网瘾/精分/互fo欢迎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Bbzv0186"
+              }
+            ]
+          }
+        },
+        "id": "2024429427975974912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122189851126649223",
+        "name": "MeiLiN🏳️‍⚧️🍥🇺🇲🇹🇼",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120002877628231680/MD4EGHwQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 114,
+          "like_count": 15,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 37
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1597486014343176192/b4993qJY_bigger.jpg",
+          "description": "G123 - 無料でブラウザゲームが気軽に遊べる",
+          "url": "https://twitter.com/g123_jp",
+          "user_id": [
+            "842184034251755520"
+          ]
+        },
+        "created_at": "2025-11-21T08:35:28.000Z",
+        "description": "“炎髪灼眼の討ち手”再臨！\n新作放置RPG『灼眼のシャナ ブレイズエッジ』のデベロッパーです。\nG123にて好評配信中！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "s.g123.jp/lgjofpqx",
+                "end": 23,
+                "expanded_url": "https://s.g123.jp/lgjofpqx",
+                "start": 0,
+                "url": "https://t.co/1XpZsgfyh4"
+              }
+            ]
+          }
+        },
+        "id": "1991787493457555456",
+        "is_identity_verified": false,
+        "location": "日本",
+        "most_recent_tweet_id": "2121180247404257691",
+        "name": "灼眼のシャナ ブレイズエッジ【デベロッパー】",
+        "pinned_tweet_id": "2099317211513188712",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991787493457555456/1788312931",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094962389074776064/HojTTWFo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1197,
+          "following_count": 2,
+          "like_count": 0,
+          "listed_count": 5,
+          "media_count": 0,
+          "tweet_count": 1
+        },
+        "url": "https://t.co/1XpZsgfyh4",
+        "username": "shanaBE_Ads",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

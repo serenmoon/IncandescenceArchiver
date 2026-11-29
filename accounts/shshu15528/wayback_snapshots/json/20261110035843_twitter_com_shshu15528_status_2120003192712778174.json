@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119835179523211264"
+      ],
+      "media_source_tweet_id": [
+        "2119835238952218866"
+      ]
+    },
+    "author_id": "2024429427975974912",
+    "conversation_id": "2120003192712778174",
+    "created_at": "2026-11-10T03:58:43.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T04:58:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120003192712778174"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1243491753019101184",
+          "start": 3,
+          "username": "fanduizhongxiu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/68f7FRezEC",
+          "end": 46,
+          "expanded_url": "https://x.com/fanduizhongxiu/status/2119835238952218866/video/1",
+          "media_key": "13_2119835179523211264",
+          "start": 23,
+          "url": "https://t.co/68f7FRezEC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120003192712778174",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2119835179523211264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119835238952218866",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fanduizhongxiu: 啊？ https://t.co/68f7FRezEC"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15603,
+        "height": 2772,
+        "media_key": "13_2119835179523211264",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119835179523211264/img/UWbBBXHgLPzUWtCW.jpg",
+        "public_metrics": {
+          "view_count": 4286
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119835179523211264/vid/avc1/1280x2772/EmC-afw-xFxHLJ1G.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119835179523211264/vid/avc1/320x692/Tqe9qE_pHZrv4y6S.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119835179523211264/vid/avc1/720x1558/S1KNfoIOPmokWB6x.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119835179523211264/vid/avc1/480x1038/GiC2pu50AGBRawrk.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119835179523211264/pl/FVAVroOzCb_tul0j.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119835179523211264"
+          ],
+          "media_source_tweet_id": [
+            "2119835238952218866"
+          ]
+        },
+        "author_id": "2024429427975974912",
+        "conversation_id": "2120003192712778174",
+        "created_at": "2026-11-10T03:58:43.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T04:58:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120003192712778174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1243491753019101184",
+              "start": 3,
+              "username": "fanduizhongxiu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/68f7FRezEC",
+              "end": 46,
+              "expanded_url": "https://x.com/fanduizhongxiu/status/2119835238952218866/video/1",
+              "media_key": "13_2119835179523211264",
+              "start": 23,
+              "url": "https://t.co/68f7FRezEC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120003192712778174",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2119835179523211264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119835238952218866",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fanduizhongxiu: 啊？ https://t.co/68f7FRezEC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119835179523211264"
+          ]
+        },
+        "author_id": "1243491753019101184",
+        "conversation_id": "2119835238952218866",
+        "created_at": "2026-11-09T16:51:20.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T17:51:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119835238952218866"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/68f7FRezEC",
+              "end": 26,
+              "expanded_url": "https://x.com/fanduizhongxiu/status/2119835238952218866/video/1",
+              "media_key": "13_2119835179523211264",
+              "start": 3,
+              "url": "https://t.co/68f7FRezEC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119835238952218866",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2119835179523211264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 7592,
+          "like_count": 74,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "啊？ https://t.co/68f7FRezEC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "恋人@Bbzv0186 家长党/含糖一年/双向/进过精卫戒网瘾/精分/互fo欢迎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Bbzv0186"
+              }
+            ]
+          }
+        },
+        "id": "2024429427975974912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120003192712778174",
+        "name": "MeiLiN🏳️‍⚧️🍥🇺🇲🇹🇼",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120002877628231680/MD4EGHwQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26,
+          "following_count": 102,
+          "like_count": 13,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 32
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-27T10:55:19.000Z",
+        "description": "共产主义者｜民主社会主义｜最终目标是以此跨入共产主义｜欢迎不同看法 但要理性讨论 ｜反对废除死刑｜支持严肃处刑毒贩｜顺直丨非被迫不销号，欢迎互fo，记得私信  https://t.co/3vss716bMM留言区",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/fanduizhongxiu",
+                "end": 103,
+                "expanded_url": "https://ngl.link/fanduizhongxiu",
+                "start": 80,
+                "url": "https://t.co/3vss716bMM"
+              }
+            ]
+          }
+        },
+        "id": "1243491753019101184",
+        "is_identity_verified": false,
+        "location": "中南海",
+        "most_recent_tweet_id": "2119978106232742278",
+        "name": "天宇",
+        "pinned_tweet_id": "2111518891268866494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1243491753019101184/1792692097",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119248429935423488/L0P1TPop_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 642,
+          "following_count": 273,
+          "like_count": 14163,
+          "listed_count": 5,
+          "media_count": 711,
+          "tweet_count": 5009
+        },
+        "url": "",
+        "username": "fanduizhongxiu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

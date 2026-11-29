@@ -1,0 +1,186 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2042940175312130071",
+    "created_at": "2026-04-11T12:17:48.000Z",
+    "edit_controls": {
+      "editable_until": "2026-04-11T13:17:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2042940175312130071"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2024210421373444096",
+          "start": 3,
+          "username": "blingbling712"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2042940175312130071",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2042793163933237447",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @blingbling712: 可是我从小到大就没被人哄过只听过...\n《大男子汉哭什么哭》\n《别哭了，再哭gun出去》\n《再哭一声没有饭吃》\n《再哭就打电话给你家长带回家哭》\n《有什么好委屈的》\n《谁叫你当初不听我的》\n《这孩子怎么跟我不亲呢》\n《这孩子怎么现在不喜欢说…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2042940175312130071",
+        "created_at": "2026-04-11T12:17:48.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-11T13:17:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2042940175312130071"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2024210421373444096",
+              "start": 3,
+              "username": "blingbling712"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2042940175312130071",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2042793163933237447",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @blingbling712: 可是我从小到大就没被人哄过只听过...\n《大男子汉哭什么哭》\n《别哭了，再哭gun出去》\n《再哭一声没有饭吃》\n《再哭就打电话给你家长带回家哭》\n《有什么好委屈的》\n《谁叫你当初不听我的》\n《这孩子怎么跟我不亲呢》\n《这孩子怎么现在不喜欢说…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024210421373444096",
+        "conversation_id": "2042793163933237447",
+        "created_at": "2026-04-11T02:33:38.000Z",
+        "edit_controls": {
+          "editable_until": "2026-04-11T03:33:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2042793163933237447"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2042793163933237447",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "可是我从小到大就没被人哄过只听过...\n《大男子汉哭什么哭》\n《别哭了，再哭gun出去》\n《再哭一声没有饭吃》\n《再哭就打电话给你家长带回家哭》\n《有什么好委屈的》\n《谁叫你当初不听我的》\n《这孩子怎么跟我不亲呢》\n《这孩子怎么现在不喜欢说话了呢》\n《你这孩子怎么这么矫情》\n《把眼泪给我憋回去》\n《哭什么哭，吃饭》\n《我看你是找揍了》\n《gun出来吃饭，闹什么脾气》\n《我就说了你几句怎么还哭上了》\n《大男子汉的能不能坚强点》\n《有这时间哭说不定事情早就解决了》\n《我怎么生了你这么一个小孩》"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 9388,
+          "like_count": 226,
+          "quote_count": 7,
+          "reply_count": 25,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "可是我从小到大就没被人哄过只听过...\n《大男子汉哭什么哭》\n《别哭了，再哭gun出去》\n《再哭一声没有饭吃》\n《再哭就打电话给你家长带回家哭》\n《有什么好委屈的》\n《谁叫你当初不听我的》\n《这孩子怎么跟我不亲呢》\n《这孩子怎么现在不喜欢说话了呢》\n《你这孩子怎么这么矫情》\n《把眼泪给我憋回去》"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "",
+        "id": "2024429427975974912",
+        "name": "仕水🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032614141400420352/T-7_3WNn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 30,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 15
+        },
+        "username": "shshu15528",
+        "verified": false
+      },
+      {
+        "created_at": "2026-02-18T19:53:30.000Z",
+        "description": "MtF🍥｜hrt26.02.07｜含糖｜半炸柜｜sub｜大M｜超大只不可爱｜天残党（巨丑）｜不od｜同类互fo｜锦依卫｜infp｜she/her｜姐姐！💕@rainchngshainn",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 92,
+                "start": 77,
+                "username": "rainchngshainn"
+              }
+            ]
+          }
+        },
+        "id": "2024210421373444096",
+        "location": "多伦多",
+        "name": "布林布林🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024211117850185740/xXbw-Ak6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 511,
+          "following_count": 278,
+          "like_count": 5418,
+          "listed_count": 1,
+          "media_count": 21,
+          "tweet_count": 809
+        },
+        "username": "blingbling712",
+        "verified": true
+      }
+    ]
+  }
+}

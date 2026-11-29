@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+          "id": "1552291412820893697",
+          "name": "Education Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Education through the lens of those passionate about resources and news. This topic excludes Education policy and reform.",
+          "id": "847546154439000064",
+          "name": "Education"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "id": "1188908088570470400",
+          "name": "School entrance exams"
+        }
+      }
+    ],
+    "conversation_id": "2122191284068553095",
+    "created_at": "2026-11-16T04:53:25.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:53:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122191284068553095"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2034550567146815488",
+          "start": 3,
+          "username": "mad_dogdebt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122191284068553095",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1647
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121932710554067287",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mad_dogdebt: 중국에는 AI 부정행위가 없는 이유.list\n\n1. 수능 기간엔 AI가 아예 문제를 안 풀어줌\n\n중국 수능인 가오카오 기간에는 두바오, 큐웬, 위안바오, 키미, 딥시크, 문심일언이 시험 시간 동안 사진 인식이랑 문제 풀…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Education through the lens of those passionate about resources and news. This topic excludes Education policy and reform.",
+              "id": "847546154439000064",
+              "name": "Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1188908088570470400",
+              "name": "School entrance exams"
+            }
+          }
+        ],
+        "conversation_id": "2122191284068553095",
+        "created_at": "2026-11-16T04:53:25.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:53:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122191284068553095"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2034550567146815488",
+              "start": 3,
+              "username": "mad_dogdebt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122191284068553095",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1647
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121932710554067287",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mad_dogdebt: 중국에는 AI 부정행위가 없는 이유.list\n\n1. 수능 기간엔 AI가 아예 문제를 안 풀어줌\n\n중국 수능인 가오카오 기간에는 두바오, 큐웬, 위안바오, 키미, 딥시크, 문심일언이 시험 시간 동안 사진 인식이랑 문제 풀…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2034550567146815488",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to education such as colleges, school material, schools",
+              "id": "1552291412820893697",
+              "name": "Education Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Education through the lens of those passionate about resources and news. This topic excludes Education policy and reform.",
+              "id": "847546154439000064",
+              "name": "Education"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1188908088570470400",
+              "name": "School entrance exams"
+            }
+          }
+        ],
+        "conversation_id": "2121932710554067287",
+        "created_at": "2026-11-15T11:45:56.000Z",
+        "display_text_range": [
+          0,
+          168
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T12:45:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121932710554067287"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121932710554067287",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {},
+          "text": "중국에는 AI 부정행위가 없는 이유.list\n\n1. 수능 기간엔 AI가 아예 문제를 안 풀어줌\n\n중국 수능인 가오카오 기간에는 두바오, 큐웬, 위안바오, 키미, 딥시크, 문심일언이 시험 시간 동안 사진 인식이랑 문제 풀이 기능을 막아버림. 올해는 교육부 등 5개 부처가 요구해서 회사들이 다 같이 막은 거라고 함.\n\n2. 우겨도 안 통함\n\n작년에 두바오에 시험 문제 사진을 올렸더니 \"수능 기간이라 문제 풀이 서비스를 중단한다\"고 답했음. 수능 문제 아니라고 우겨도 똑같은 답만 돌아왔다고 함.\n\n3. 차단 시간까지 분 단위로 정해둠\n\n위안바오는 6월 7~10일 오전 8시부터 오후 5시, 하루는 6시 15분까지 기능을 막는다고 공지했음. 시험 끝나면 다시 풀리고, 일상 대화 같은 기능은 그대로 쓸 수 있었다고 함.\n\n4. 시험장엔 AI 감독관이 있음(이거 괜찮은것 같음)\n\n광둥성은 2024년부터 모든 시험장 CCTV를 AI가 실시간으로 분석하고 있음. 물건 건네기, 감독관 딴짓 같은 12가지 행동을 잡아내면 바로 캡처해서 시험 본부로 보낸다고 함.\n\n5. 눈만 돌려도 경고가 감\n\n펜 떨어뜨리고 줍는 건 괜찮은데, 줍는 척하면서 양옆을 보면 감독관한테 자동으로 경고가 간다고 함. 최종 판단은 감독관이 하지만 속삭임이나 시선 교환까지 다 잡아낸다고 함.\n\n6. 스마트 안경이랑 스마트 워치도 잡음\n\n올해 광둥 공안은 스마트 안경이나 스마트 워치를 AI에 연결해서 답을 받는 신종 수법을 집중 단속했음. 시험장 608곳 주변의 이상 신호를 탐지하고, 무선 신호 차단기에 스마트 보안 검색대까지 깔았다고 함.\n\n7. 걸리면 감옥 감\n\n중국은 시험 부정행위가 형법상 범죄임. 수능에서 부정행위를 조직하면 '심각한 경우'로 쳐서 최대 징역 7년이고, 대리시험이나 무선 커닝 장비를 쓰는 것도 형사처벌 대상이라고 함.\n\n8. 1300만 명이 인생을 거는 시험임\n\n작년 가오카오 응시자는 약 1335만 명이었음. 사실상 대학 가는 유일한 길이라 국가가 시험 하나에 AI 회사, 경찰, 교육부까지 다 동원하는 거라고 함.\n\n솔직히 도입해야 되는거 몇개 보인다. 개인적으로 4번과 7번.\n\n감옥가야지. 누군가의 인생을 망칠 수도 있는 시험인데."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1365,
+          "impression_count": 1149430,
+          "like_count": 8623,
+          "quote_count": 555,
+          "reply_count": 256,
+          "retweet_count": 1647
+        },
+        "reply_settings": "everyone",
+        "text": "중국에는 AI 부정행위가 없는 이유.list\n\n1. 수능 기간엔 AI가 아예 문제를 안 풀어줌\n\n중국 수능인 가오카오 기간에는 두바오, 큐웬, 위안바오, 키미, 딥시크, 문심일언이 시험 시간 동안 사진 인식이랑 문제 풀이 기능을 막아버림. 올해는 교육부 등 5개 부처가 요구해서 회사들이 다 같이 막은"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "恋人@Bbzv0186 家长党/含糖一年/双向/进过精卫戒网瘾/精分/互fo欢迎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Bbzv0186"
+              }
+            ]
+          }
+        },
+        "id": "2024429427975974912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122191284068553095",
+        "name": "MeiLiN🏳️‍⚧️🍥🇺🇲🇹🇼",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120002877628231680/MD4EGHwQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 119,
+          "like_count": 15,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 45
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-19T08:40:30.000Z",
+        "description": "빚 1억 → 부업으로 월 400~500만원\nX 시작 한 달 만에 주급 255만원(프로필 링크)\n부업/SNS 수익화 꿀팁 하이라이트\n\n협찬•협업 문의 DM or maddogdebt@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "litt.ly/mad_dogdebt",
+                "end": 23,
+                "expanded_url": "https://litt.ly/mad_dogdebt",
+                "start": 0,
+                "url": "https://t.co/ZkfgNcRNvS"
+              }
+            ]
+          }
+        },
+        "id": "2034550567146815488",
+        "is_identity_verified": true,
+        "location": "X 수익화 전자책 구매 링크",
+        "most_recent_tweet_id": "2122190338484019305",
+        "name": "빚갚는미친개",
+        "pinned_tweet_id": "2106370076760821832",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034550906096877568/uBAkDUVr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30462,
+          "following_count": 2259,
+          "like_count": 10496,
+          "listed_count": 60,
+          "media_count": 4620,
+          "tweet_count": 53847
+        },
+        "url": "https://t.co/ZkfgNcRNvS",
+        "username": "mad_dogdebt",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

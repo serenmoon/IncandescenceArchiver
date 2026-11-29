@@ -1,0 +1,132 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2029181249756262400"
+      ]
+    },
+    "author_id": "2024429427975974912",
+    "conversation_id": "2029181253132706045",
+    "created_at": "2026-03-04T13:04:45.000Z",
+    "edit_controls": {
+      "editable_until": "2026-03-04T14:04:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2029181253132706045"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/lbtTsd00Ib",
+          "end": 33,
+          "expanded_url": "https://x.com/shshu15528/status/2029181253132706045/photo/1",
+          "media_key": "3_2029181249756262400",
+          "start": 10,
+          "url": "https://t.co/lbtTsd00Ib"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2029181253132706045",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "可代购补和色.日雌 https://t.co/lbtTsd00Ib"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 637,
+        "media_key": "3_2029181249756262400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HCkZmHia8AAKyAG.jpg",
+        "width": 608
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2029181249756262400"
+          ]
+        },
+        "author_id": "2024429427975974912",
+        "conversation_id": "2029181253132706045",
+        "created_at": "2026-03-04T13:04:45.000Z",
+        "edit_controls": {
+          "editable_until": "2026-03-04T14:04:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2029181253132706045"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lbtTsd00Ib",
+              "end": 33,
+              "expanded_url": "https://x.com/shshu15528/status/2029181253132706045/photo/1",
+              "media_key": "3_2029181249756262400",
+              "start": 10,
+              "url": "https://t.co/lbtTsd00Ib"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2029181253132706045",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "可代购补和色.日雌 https://t.co/lbtTsd00Ib"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "",
+        "id": "2024429427975974912",
+        "name": "仕水🏳️‍⚧️💜🍥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024438345351516162/dGIxDfGB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 7,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 4
+        },
+        "username": "shshu15528",
+        "verified": false
+      }
+    ]
+  }
+}
