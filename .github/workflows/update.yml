@@ -11,6 +11,10 @@ concurrency:
   cancel-in-progress: false
 
 on:
+  # 每天北京时间 00:00 自动增量（北京时间 = UTC+8，所以是前一天的 UTC 16:00）
+  # 注意：GitHub 的定时任务在高峰期可能延迟几分钟到半小时触发
+  schedule:
+    - cron: '0 16 * * *'
   workflow_dispatch:
     inputs:
       from_setup:

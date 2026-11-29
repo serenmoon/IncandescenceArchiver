@@ -3,8 +3,7 @@ __pycache__/
 *.py[cod]
 *.pyo
 
-# 账号数据（本仓库只放工具，存档数据在各自账号仓库里）
-accounts/
+# 注意：本仓库就是存档数据仓库，accounts/ 必须被跟踪，不能忽略
 
 # 本地临时产物
 cdx_data.json.bak
