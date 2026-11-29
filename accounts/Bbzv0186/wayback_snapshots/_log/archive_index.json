@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-29T22:31:09",
+  "last_updated": "2026-11-29T22:33:08",
   "html": {
     "https://web.archive.org/web/20260528140618if_/https://twitter.com/Bbzv0186/status/2059999711675752494": {
       "status": "done",
@@ -2994,13 +2994,13 @@
       "last_updated": "2026-11-29T11:16:05"
     },
     "https://pbs.twimg.com/profile_images/2089870575573573632/K0YaUYme_normal.jpg": {
-      "status": "failed",
+      "status": "failed_all",
       "referenced_by": [
         "20260930143548_twitter_com_Bbzv0186_status_2105305615853826342.json"
       ],
-      "last_updated": "2026-11-29T11:16:14",
-      "last_reason": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260930143548if_/https://pbs.twimg.com/profile_images/2089870575573573632/K0YaUYme_normal.jpg (Caused by NewConnectionError(\"HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-      "miss_count": 1
+      "last_updated": "2026-11-29T22:33:05",
+      "last_reason": "HTTPError: 404 Client Error: NOT FOUND for url: https://web.archive.org/web/20260930143548if_/https://pbs.twimg.com/profile_images/2089870575573573632/K0YaUYme_normal.jpg",
+      "miss_count": 2
     },
     "https://pbs.twimg.com/profile_images/1868702280343801856/VCqgJsef_normal.jpg": {
       "status": "done",
@@ -5635,7 +5635,7 @@
       "last_updated": "2026-11-29T11:16:05"
     },
     "20260930143548_twitter_com_Bbzv0186_status_2105305615853826342.json": {
-      "status": "failed",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -5644,7 +5644,7 @@
           "https://pbs.twimg.com/profile_images/2089870575573573632/K0YaUYme_normal.jpg"
         ]
       },
-      "last_updated": "2026-11-29T22:30:37",
+      "last_updated": "2026-11-29T22:33:05",
       "miss_count": 2
     },
     "20261002133100_twitter_com_Bbzv0186_status_2106014087373271537.json": {
