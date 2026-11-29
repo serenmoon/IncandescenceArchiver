@@ -5144,16 +5144,38 @@ def cmd_fetch_cdx(args: argparse.Namespace) -> int:
     safe_print(f"  url={CDX_BASE_URL}")
     safe_print(f"  params={params}")
 
-    try:
-        resp = get_session().get(CDX_BASE_URL, params=params, timeout=60)
-        resp.raise_for_status()
-    except Exception as e:
+    # CDX 接口经常抽风：503 / 504 / 429 很常见，单次失败就让整个账号空手而归。
+    # 这里按 REQUEST_ATTEMPTS 做指数退避重试，只有 4xx（除 408/429）才直接放弃。
+    resp = None
+    last_exc: Exception | None = None
+    for attempt in range(1, REQUEST_ATTEMPTS + 1):
+        try:
+            resp = get_session().get(CDX_BASE_URL, params=params, timeout=60)
+            resp.raise_for_status()
+            break
+        except Exception as e:
+            last_exc = e
+            resp = None
+            retryable = _should_retry(e) or (
+                isinstance(e, requests.HTTPError) and e.response is not None
+                and e.response.status_code in (500, 502, 503, 504)
+            )
+            if not retryable or attempt >= REQUEST_ATTEMPTS:
+                break
+            wait = _retry_wait_for(e, attempt)
+            safe_print(f"[fetch-cdx] 第 {attempt} 次失败（{type(e).__name__}: {e}），{wait:.1f}s 后重试")
+            time.sleep(wait)
+
+    if resp is None:
+        e = last_exc
         safe_print(f"[fetch-cdx] 请求失败：{type(e).__name__}: {e}")
         if "hostname_blocked" in str(e) or "403" in str(e):
             safe_print(
                 "  注意：你的网络可能屏蔽了 web.archive.org。\n"
                 "  解决：换代理 / VPN / 直连环境后重试。"
             )
+        elif "503" in str(e) or "504" in str(e):
+            safe_print("  Wayback CDX 服务暂时不可用（5xx），稍后重跑即可；不影响已下载的数据。")
         return 1
 
     try:
