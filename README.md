@@ -468,7 +468,25 @@ retry --image-failed-all / --video-failed-all / --avatar-failed-all
 → clean-html → build-index → push
 ```
 
-**账号列表来源**：`update.yml` / `retry_all.yml` 优先扫描 `accounts/` 下含 `wayback_snapshots` 的子目录；扫不到才回退用仓库名当用户名（`setup.yml` 与 `retry_all.yml` 还支持可选的 `accounts.txt`，一行一个账号，`#` 开头为注释）。
+**账号列表来源**：`update.yml` / `retry_all.yml` 优先扫描 `accounts/` 下含 `wayback_snapshots` 的子目录；扫不到才回退用仓库名当用户名（三个 workflow 都还支持可选的 `accounts.txt`，一行一个账号，`#` 开头为注释）。
+
+**并发与推送**：三个 workflow 共用 `concurrency: archive-data` 组，同一时间只会跑一个，避免并发 push 打架；每次 push 前都会 `git pull --rebase --autostash`。
+
+**超大文件**：单个文件超过 100MB（GitHub 硬限制）会被 `git rm --cached` 移出索引，并自动写入 `.gitignore`，下次 `git add -A` 不会再把它加回来。
+
+---
+
+## 常见问题
+
+**`build-index` 报 `UnboundLocalError: json_data`** — 早期版本的 bug，已修复（`html/` 里有文件但 `json/` 缺对应 JSON 时触发）。升级到最新 `archive.py` 即可。
+
+**Windows 控制台刷一堆 `UnicodeEncodeError: 'gbk' codec`** — 也是早期版本的 bug（日志里的 `✓` / `✗` / `⚠` / `→` 在 GBK 代码页下编码不了）。已修复；旧版本临时绕过可以 `set PYTHONIOENCODING=utf-8`。
+
+**`fetch-cdx` 报 `unrecognized arguments: --no-collapse-digest`** — 该参数从来不存在，正确写法是 `--collapse-digest`（要按 digest 去重才加）。
+
+**Actions 里 `git push` 失败 / 403** — 检查仓库 Settings → Actions → General 的 Workflow permissions 是否给了 `Read and write`；要链式派发别的 workflow，还需要自建 `DISPATCH_TOKEN`（PAT）secret。
+
+**Actions 拉到的 `archive.py` 和仓库里的不一致** — workflow 默认优先用仓库根目录自带的 `archive.py`，没有再拉 `ARCHIVE_PY_URL`（默认 `sjshb57/Test` 的 CI 调优副本）。想固定版本就在 Settings → Variables 里设 `ARCHIVE_PY_URL` 指向自己的 fork/commit。
 
 ---
 
