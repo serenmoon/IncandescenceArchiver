@@ -115,8 +115,10 @@ jobs:
           COUNT=$(git diff --cached --name-only | grep -v -e "/_log/" -e "/archive_index\.json$" -e "/index\.json$" -e "/media_index\.json$" | wc -l)
           [ "$COUNT" -eq 0 ] && COUNT=$(git diff --cached --numstat | wc -l)
           git commit -m "🔁 全量重试 图片 (+${COUNT} 文件) $(date -u +%Y-%m-%d) [skip ci]"
-          # 先同步远端，避免 push 被拒；rebase 冲突时中止并保持工作区干净
-          git pull --rebase --autostash origin main || git rebase --abort 2>/dev/null || true
+          # 先同步远端再推。这里用 merge -X ours：冲突时保留本次刚生成的内容
+          # （README/index.html 每次都由 workflow 重新生成，远端旧版没有保留价值）。
+          # 用 rebase 的话一旦冲突就会中止，紧接着的 push 必然被拒（实测踩过）。
+          git pull --no-rebase --no-edit -X ours origin main || true
           git push
 
   retry-video:
@@ -203,8 +205,10 @@ jobs:
           COUNT=$(git diff --cached --name-only | grep -v -e "/_log/" -e "/archive_index\.json$" -e "/index\.json$" -e "/media_index\.json$" | wc -l)
           [ "$COUNT" -eq 0 ] && COUNT=$(git diff --cached --numstat | wc -l)
           git commit -m "🔁 全量重试 视频 (+${COUNT} 文件) $(date -u +%Y-%m-%d) [skip ci]"
-          # 先同步远端，避免 push 被拒；rebase 冲突时中止并保持工作区干净
-          git pull --rebase --autostash origin main || git rebase --abort 2>/dev/null || true
+          # 先同步远端再推。这里用 merge -X ours：冲突时保留本次刚生成的内容
+          # （README/index.html 每次都由 workflow 重新生成，远端旧版没有保留价值）。
+          # 用 rebase 的话一旦冲突就会中止，紧接着的 push 必然被拒（实测踩过）。
+          git pull --no-rebase --no-edit -X ours origin main || true
           git push
 
   retry-avatar:
@@ -299,6 +303,8 @@ jobs:
           COUNT=$(git diff --cached --name-only | grep -v -e "/_log/" -e "/archive_index\.json$" -e "/index\.json$" -e "/media_index\.json$" | wc -l)
           [ "$COUNT" -eq 0 ] && COUNT=$(git diff --cached --numstat | wc -l)
           git commit -m "✅ 全量重试完成 (+${COUNT} 文件) $(date -u +%Y-%m-%d) [skip ci]"
-          # 先同步远端，避免 push 被拒；rebase 冲突时中止并保持工作区干净
-          git pull --rebase --autostash origin main || git rebase --abort 2>/dev/null || true
+          # 先同步远端再推。这里用 merge -X ours：冲突时保留本次刚生成的内容
+          # （README/index.html 每次都由 workflow 重新生成，远端旧版没有保留价值）。
+          # 用 rebase 的话一旦冲突就会中止，紧接着的 push 必然被拒（实测踩过）。
+          git pull --no-rebase --no-edit -X ours origin main || true
           git push

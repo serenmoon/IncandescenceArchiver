@@ -177,8 +177,10 @@ jobs:
           git diff --cached --quiet && echo "无新内容" && exit 0
           COUNT=$(git diff --cached --numstat | wc -l)
           git commit -m "🗂️ 首次建档 HTML+图片 (+${COUNT} 文件) [skip ci]"
-          # 先同步远端，避免 push 被拒；rebase 冲突时中止并保持工作区干净
-          git pull --rebase --autostash origin main || git rebase --abort 2>/dev/null || true
+          # 先同步远端再推。这里用 merge -X ours：冲突时保留本次刚生成的内容
+          # （README/index.html 每次都由 workflow 重新生成，远端旧版没有保留价值）。
+          # 用 rebase 的话一旦冲突就会中止，紧接着的 push 必然被拒（实测踩过）。
+          git pull --no-rebase --no-edit -X ours origin main || true
           git push
 
       - name: 开启 GitHub Pages
@@ -268,7 +270,7 @@ jobs:
 
           push_with_retry () {
             for i in 1 2 3 4 5; do
-              git pull --rebase --autostash origin main || git rebase --abort 2>/dev/null || true
+              git pull --no-rebase --no-edit -X ours origin main || true
               git push && return 0
               echo "  [推送失败 第 ${i}/5 次，等 $((i*15))s 重试]"
               sleep $((i*15))
@@ -397,8 +399,10 @@ jobs:
           if git diff --cached --quiet; then echo "✅ 无新内容"; exit 0; fi
           COUNT=$(git diff --cached --numstat | wc -l)
           git commit -m "✅ 首次建档完成 (+${COUNT} 文件) [skip ci]"
-          # 先同步远端，避免 push 被拒；rebase 冲突时中止并保持工作区干净
-          git pull --rebase --autostash origin main || git rebase --abort 2>/dev/null || true
+          # 先同步远端再推。这里用 merge -X ours：冲突时保留本次刚生成的内容
+          # （README/index.html 每次都由 workflow 重新生成，远端旧版没有保留价值）。
+          # 用 rebase 的话一旦冲突就会中止，紧接着的 push 必然被拒（实测踩过）。
+          git pull --no-rebase --no-edit -X ours origin main || true
           git push
           echo "🔗 ${{ steps.info.outputs.pages_url }}"
 
