@@ -1,0 +1,437 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1945767299912511488",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026820777",
+          "name": "Android"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile",
+          "id": "848985956778561538",
+          "name": "Mobile"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026820777",
+          "name": "Android"
+        }
+      }
+    ],
+    "conversation_id": "2126280235419365386",
+    "created_at": "2026-11-27T11:41:27.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T12:41:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126280235419365386"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1448159848219099137",
+          "start": 3,
+          "username": "A60_One"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126280235419365386",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 137
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126213878615015469",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @A60_One: 【紧急求助｜请帮帮这位年轻的开源开发者】\n\n开源开发者 fuqiuluo（伏秋洛，真名张雨鑫），今年仅 22 岁，是一名大四学生，也是 Android 逆向、移动安全及 QQBot 社区的活跃贡献者。\n\n他曾开发或参与 unidbg-fetch-qsi…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1945767299912511488",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2126280235419365386",
+        "created_at": "2026-11-27T11:41:27.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:41:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126280235419365386"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1448159848219099137",
+              "start": 3,
+              "username": "A60_One"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126280235419365386",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 137
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126213878615015469",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @A60_One: 【紧急求助｜请帮帮这位年轻的开源开发者】\n\n开源开发者 fuqiuluo（伏秋洛，真名张雨鑫），今年仅 22 岁，是一名大四学生，也是 Android 逆向、移动安全及 QQBot 社区的活跃贡献者。\n\n他曾开发或参与 unidbg-fetch-qsi…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1448159848219099137",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          }
+        ],
+        "conversation_id": "2126213878615015469",
+        "created_at": "2026-11-27T07:17:46.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:17:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126213878615015469"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126213878615015469",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "m.qsmutual.com/fund/detail?pr…",
+                "end": 437,
+                "expanded_url": "https://m.qsmutual.com/fund/detail?projuuid=707d9690-2f56-4e1b-adb1-84b862e94c5b",
+                "start": 414,
+                "url": "https://t.co/geDm7KcKRr"
+              },
+              {
+                "display_url": "github.com/PangBaiWork/Sa…",
+                "end": 472,
+                "expanded_url": "https://github.com/PangBaiWork/SaveFQL",
+                "start": 449,
+                "url": "https://t.co/2s1AlIbfLR"
+              }
+            ]
+          },
+          "text": "【紧急求助｜请帮帮这位年轻的开源开发者】\n\n开源开发者 fuqiuluo（伏秋洛，真名张雨鑫），今年仅 22 岁，是一名大四学生，也是 Android 逆向、移动安全及 QQBot 社区的活跃贡献者。\n\n他曾开发或参与 unidbg-fetch-qsign、Shamrock、ZygiskNext、amice 等开源项目，并曾在字节跳动、阿里巴巴实习，已拿到阿里巴巴的转正 Offer。\n\n然而，11 月 25 日下午，他在学校宿舍突发心脏骤停，历经近 4 小时抢救才恢复心跳。目前仍在长沙市中心医院急诊 ICU，依靠 ECMO 维持生命，病情危重。\n\n他的父母常年靠工地零工维生，家庭经济困难。ECMO 启动费用约 6–7 万元，后续 ICU 每天还需 1–2 万元，且目前没有医保报销，巨额医疗费用已远超家庭承受能力。\n\n恳请开源社区的朋友伸出援手。无论是捐助还是转发，都可能为这位年轻的开发者争取一线生机。\n\n捐助链接：\nhttps://t.co/geDm7KcKRr\n事件详情与持续更新：\nhttps://t.co/2s1AlIbfLR\n\n愿他早日脱离生命危险，重新回到热爱的开源世界。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 75,
+          "impression_count": 61087,
+          "like_count": 644,
+          "quote_count": 6,
+          "reply_count": 48,
+          "retweet_count": 137
+        },
+        "reply_settings": "everyone",
+        "text": "【紧急求助｜请帮帮这位年轻的开源开发者】\n\n开源开发者 fuqiuluo（伏秋洛，真名张雨鑫），今年仅 22 岁，是一名大四学生，也是 Android 逆向、移动安全及 QQBot 社区的活跃贡献者。\n\n他曾开发或参与 unidbg-fetch-qsign、Shamrock、ZygiskNext、amice"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-17T08:47:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "SG",
+              "full_name": "Singapore",
+              "geo": {
+                "coordinates": [
+                  103.8,
+                  1.36667
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "生如夏花之绚烂，死如秋叶之静美\n恋人：@shshu15528",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 19,
+                "username": "shshu15528"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bbzv.de5.net",
+                "end": 23,
+                "expanded_url": "https://bbzv.de5.net/",
+                "start": 0,
+                "url": "https://t.co/npjYNFyA2y"
+              }
+            ]
+          }
+        },
+        "id": "1945767299912511488",
+        "is_identity_verified": false,
+        "location": "新加坡",
+        "most_recent_tweet_id": "2126280235419365386",
+        "name": "柠夏 🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945767299912511488/1785330495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119763005525413888/HrCzxDnT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 541,
+          "following_count": 592,
+          "like_count": 139,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 215
+        },
+        "url": "https://t.co/npjYNFyA2y",
+        "username": "Bbzv0186",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-13T05:33:24.000Z",
+        "description": "正在加载个人简介......",
+        "id": "1448159848219099137",
+        "is_identity_verified": false,
+        "location": "罗德岛",
+        "most_recent_tweet_id": "2126251345636360351",
+        "name": "A60",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1448159848219099137/1685666640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1664431471799721984/TxNn-Xad_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 630,
+          "following_count": 20,
+          "like_count": 104,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 88
+        },
+        "url": "",
+        "username": "A60_One",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

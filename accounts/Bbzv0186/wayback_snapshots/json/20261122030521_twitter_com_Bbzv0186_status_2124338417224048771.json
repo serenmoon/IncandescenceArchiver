@@ -1,0 +1,490 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1945767299912511488",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Sadiq Khan",
+          "id": "844909864316940288",
+          "name": "Sadiq Khan"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Sadiq Khan",
+          "id": "844909864316940288",
+          "name": "Sadiq Khan"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sadiq Khan",
+          "id": "844909864316940288",
+          "name": "Sadiq Khan"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2124338417224048771",
+    "created_at": "2026-11-22T03:05:21.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T04:05:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124338417224048771"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "14700117",
+          "start": 3,
+          "username": "MayorofLondon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124338417224048771",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1126
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123737034279752059",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @MayorofLondon: Transphobia and hatred have no place in our society.\n\nToday, on Transgender Day of Remembrance, we remember those whose…"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "A photo of the Trans flag flying outside London's City Hall. In the background is the Union Jack flag and the Ukraine flag. ",
+        "height": 1285,
+        "media_key": "3_2123736685443751936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXkHQ2xXIAAi0sP.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1945767299912511488",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Sadiq Khan",
+              "id": "844909864316940288",
+              "name": "Sadiq Khan"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Sadiq Khan",
+              "id": "844909864316940288",
+              "name": "Sadiq Khan"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sadiq Khan",
+              "id": "844909864316940288",
+              "name": "Sadiq Khan"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2124338417224048771",
+        "created_at": "2026-11-22T03:05:21.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:05:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124338417224048771"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "14700117",
+              "start": 3,
+              "username": "MayorofLondon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124338417224048771",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1126
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123737034279752059",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @MayorofLondon: Transphobia and hatred have no place in our society.\n\nToday, on Transgender Day of Remembrance, we remember those whose…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123736685443751936"
+          ]
+        },
+        "author_id": "14700117",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1332033569116459008",
+              "name": "London"
+            }
+          },
+          {
+            "domain": {
+              "description": "For local-level news entities",
+              "id": "171",
+              "name": "Local News"
+            },
+            "entity": {
+              "id": "1332033569116459008",
+              "name": "London"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Sadiq Khan",
+              "id": "844909864316940288",
+              "name": "Sadiq Khan"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Sadiq Khan",
+              "id": "844909864316940288",
+              "name": "Sadiq Khan"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sadiq Khan",
+              "id": "844909864316940288",
+              "name": "Sadiq Khan"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "london",
+              "id": "855412191050121217",
+              "name": "London"
+            }
+          }
+        ],
+        "conversation_id": "2123737034279752059",
+        "created_at": "2026-11-20T11:15:40.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T12:15:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123737034279752059"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Q8GXaFemsS",
+              "end": 301,
+              "expanded_url": "https://x.com/MayorofLondon/status/2123737034279752059/photo/1",
+              "media_key": "3_2123736685443751936",
+              "start": 278,
+              "url": "https://t.co/Q8GXaFemsS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123737034279752059",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "alt_text": "A photo of the Trans flag flying outside London's City Hall. In the background is the Union Jack flag and the Ukraine flag. ",
+            "media_key": "3_2123736685443751936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Transphobia and hatred have no place in our society.\n\nToday, on Transgender Day of Remembrance, we remember those whose lives were lost to anti-trans violence.\n\nLondon must be a city where trans people feel safe, valued and free to be themselves. We must keep fighting for that future."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 223,
+          "impression_count": 167987,
+          "like_count": 7515,
+          "quote_count": 235,
+          "reply_count": 0,
+          "retweet_count": 1126
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "Transphobia and hatred have no place in our society.\n\nToday, on Transgender Day of Remembrance, we remember those whose lives were lost to anti-trans violence.\n\nLondon must be a city where trans people feel safe, valued and free to be themselves. We must keep fighting for that https://t.co/Q8GXaFemsS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-17T08:47:57.000Z",
+        "description": "生如夏花之绚烂，死如秋叶之静美\n恋人：@shshu15528",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 19,
+                "username": "shshu15528"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bbzv.de5.net",
+                "end": 23,
+                "expanded_url": "https://bbzv.de5.net/",
+                "start": 0,
+                "url": "https://t.co/npjYNFy2d0"
+              }
+            ]
+          }
+        },
+        "id": "1945767299912511488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124338417224048771",
+        "name": "柠夏 🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945767299912511488/1785330495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119763005525413888/HrCzxDnT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 539,
+          "following_count": 581,
+          "like_count": 147,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 207
+        },
+        "url": "https://t.co/npjYNFy2d0",
+        "username": "Bbzv0186",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2008-05-08T13:23:35.000Z",
+        "description": "Husband, father, and Mayor of the greatest city in the world. He/Him. Tweets before 9 May 2016 are from the previous Mayor.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/mayorofldn",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/mayorofldn",
+                "start": 0,
+                "url": "https://t.co/UsQ3SpuwEs"
+              }
+            ]
+          }
+        },
+        "id": "14700117",
+        "is_identity_verified": false,
+        "location": "London",
+        "most_recent_tweet_id": "2124207490107621818",
+        "name": "Mayor of London, Sadiq Khan",
+        "pinned_tweet_id": "1968213178619445492",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/14700117/1778771951",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053402263805104133/adMwbufu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2879534,
+          "following_count": 968,
+          "like_count": 306,
+          "listed_count": 8856,
+          "media_count": 10031,
+          "tweet_count": 36944
+        },
+        "url": "https://t.co/UsQ3SpuwEs",
+        "username": "MayorofLondon",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  }
+}

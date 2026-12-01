@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2024429427975974912",
+    "conversation_id": "2126297287525888377",
+    "created_at": "2026-11-28T14:26:19.000Z",
+    "display_text_range": [
+      9,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T15:26:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126684114455769512"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105470749217800192",
+          "start": 0,
+          "username": "gscdrd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126684114455769512",
+    "in_reply_to_user_id": "2105470749217800192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126297287525888377",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@gscdrd3 哇哇，姐姐好漂亮"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7327,
+        "height": 1280,
+        "media_key": "13_2126297269842677760",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126297269842677760/img/1txGOG7LV1nTF64q.jpg",
+        "public_metrics": {
+          "view_count": 1053
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126297269842677760/vid/avc1/320x568/vu8XnoX8exOyjMEe.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126297269842677760/vid/avc1/480x852/NJwXfjDM9gpG0rCp.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126297269842677760/vid/avc1/720x1280/VD8WIgSk9p6vLbdy.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126297269842677760/pl/ZVejjQVWNIS7d1Fc.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024429427975974912",
+        "conversation_id": "2126297287525888377",
+        "created_at": "2026-11-28T14:26:19.000Z",
+        "display_text_range": [
+          9,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T15:26:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126684114455769512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105470749217800192",
+              "start": 0,
+              "username": "gscdrd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126684114455769512",
+        "in_reply_to_user_id": "2105470749217800192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126297287525888377",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gscdrd3 哇哇，姐姐好漂亮"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126297269842677760"
+          ]
+        },
+        "author_id": "2105470749217800192",
+        "conversation_id": "2126297287525888377",
+        "created_at": "2026-11-27T12:49:12.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:49:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126297287525888377"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yej90stuMZ",
+              "end": 50,
+              "expanded_url": "https://x.com/gscdrd3/status/2126297287525888377/video/1",
+              "media_key": "13_2126297269842677760",
+              "start": 27,
+              "url": "https://t.co/yej90stuMZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126297287525888377",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126297269842677760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2147,
+          "like_count": 81,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "去年今天    那时候还没130斤，，，忆往昔，，， https://t.co/yej90stuMZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T10:22:56.000Z",
+        "description": "恋人@Bbzv0186 家长党/含糖一年/双向/进过精卫戒网瘾/精分/互fo欢迎",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Bbzv0186"
+              }
+            ]
+          }
+        },
+        "id": "2024429427975974912",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126684114455769512",
+        "name": "MeiLiN🏳️‍⚧️🍥🇺🇲🇹🇼",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120002877628231680/MD4EGHwQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71,
+          "following_count": 139,
+          "like_count": 18,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 49
+        },
+        "url": "",
+        "username": "shshu15528",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T01:33:04.000Z",
+        "description": "he/she/they 任何代词 @dual_runplex",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 17,
+                "username": "dual_runplex"
+              }
+            ]
+          }
+        },
+        "id": "2105470749217800192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126680833226637799",
+        "name": "网调且骚爹（备孕中）",
+        "pinned_tweet_id": "2124736036312055984",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105470749217800192/1790818590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124421760624054273/XrdLDkto_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1416,
+          "following_count": 1210,
+          "like_count": 1335,
+          "listed_count": 5,
+          "media_count": 212,
+          "tweet_count": 1950
+        },
+        "url": "",
+        "username": "gscdrd3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

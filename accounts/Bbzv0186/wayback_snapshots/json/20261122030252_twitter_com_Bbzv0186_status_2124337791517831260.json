@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1945767299912511488",
+    "conversation_id": "2124337791517831260",
+    "created_at": "2026-11-22T03:02:52.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T04:02:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124337791517831260"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1845674780416208897",
+          "start": 3,
+          "username": "mikumi_huihui5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124337791517831260",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124324487135187204",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mikumi_huihui5: 跨圈入圈须知：\n1.吃药不会很大程度改变外貌\n2.药圈长期与od，自残，精神疾病相关\n3.确定你是为什么想吃药，是想变成女性还是单纯想变可爱\n4.药娘并不是男娘\n5.药圈并不都是好人\n6.吃药以后会天天想着跟别人面基\n7.吃药以后喉结会退…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1945767299912511488",
+        "conversation_id": "2124337791517831260",
+        "created_at": "2026-11-22T03:02:52.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:02:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124337791517831260"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1845674780416208897",
+              "start": 3,
+              "username": "mikumi_huihui5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124337791517831260",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124324487135187204",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mikumi_huihui5: 跨圈入圈须知：\n1.吃药不会很大程度改变外貌\n2.药圈长期与od，自残，精神疾病相关\n3.确定你是为什么想吃药，是想变成女性还是单纯想变可爱\n4.药娘并不是男娘\n5.药圈并不都是好人\n6.吃药以后会天天想着跟别人面基\n7.吃药以后喉结会退…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1845674780416208897",
+        "conversation_id": "2124324487135187204",
+        "created_at": "2026-11-22T02:10:00.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T03:10:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124324487135187204"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124324487135187204",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 341,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "跨圈入圈须知：\n1.吃药不会很大程度改变外貌\n2.药圈长期与od，自残，精神疾病相关\n3.确定你是为什么想吃药，是想变成女性还是单纯想变可爱\n4.药娘并不是男娘\n5.药圈并不都是好人\n6.吃药以后会天天想着跟别人面基\n7.吃药以后喉结会退化，体毛会减少，性欲会衰退\n8.吃药以后会天天想着跟别人开趴"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-17T08:47:57.000Z",
+        "description": "生如夏花之绚烂，死如秋叶之静美\n恋人：@shshu15528",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 19,
+                "username": "shshu15528"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bbzv.de5.net",
+                "end": 23,
+                "expanded_url": "https://bbzv.de5.net/",
+                "start": 0,
+                "url": "https://t.co/npjYNFy2d0"
+              }
+            ]
+          }
+        },
+        "id": "1945767299912511488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124337791517831260",
+        "name": "柠夏 🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945767299912511488/1785330495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119763005525413888/HrCzxDnT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 539,
+          "following_count": 581,
+          "like_count": 147,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 206
+        },
+        "url": "https://t.co/npjYNFy2d0",
+        "username": "Bbzv0186",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-14T03:55:43.000Z",
+        "description": "同类互fo\n买糖🍬/药物咨询🍥/扩列\nTG消息秒回：https://t.co/mhMUnF6GNe\n微信：mikumi22334\nqq:2198850363\n21|心理委员|依存症|mtf|xyn|二次元|特别粘人|不可以欺负我|特别害羞|杂鱼|腹黑|病娇|缺爱|抖M/S|重抑",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/mikumi_huihui",
+                "end": 49,
+                "expanded_url": "http://t.me/mikumi_huihui",
+                "start": 26,
+                "url": "https://t.co/mhMUnF6GNe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/mikumi_huihui",
+                "end": 23,
+                "expanded_url": "http://t.me/mikumi_huihui",
+                "start": 0,
+                "url": "https://t.co/mhMUnF6GNe"
+              }
+            ]
+          }
+        },
+        "id": "1845674780416208897",
+        "is_identity_verified": false,
+        "location": "東亞",
+        "most_recent_tweet_id": "2124333462593421720",
+        "name": "惠惠(糖🍥商)🏳️‍⚧️（中二病也要mtf）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1845674780416208897/1793421305",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116388405701693440/9u0klEbP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8664,
+          "following_count": 1162,
+          "like_count": 5781,
+          "listed_count": 8,
+          "media_count": 411,
+          "tweet_count": 2410
+        },
+        "url": "https://t.co/mhMUnF6GNe",
+        "username": "mikumi_huihui5",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

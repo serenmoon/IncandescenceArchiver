@@ -1,0 +1,706 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1945767299912511488",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10042847655",
+          "name": "Fitbit"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Fitness",
+          "id": "872553326499422208",
+          "name": "Fitness"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Fitness Brands",
+          "id": "917853669017624576",
+          "name": "Fitness Brands"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Brands (Wellness & Health)",
+          "id": "918538050610782208",
+          "name": "Wellness and health brands"
+        }
+      }
+    ],
+    "conversation_id": "2126538674586423735",
+    "created_at": "2026-11-28T04:48:23.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T05:48:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126538674586423735"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2112056419679891456",
+          "start": 3,
+          "username": "gunmu0721"
+        },
+        {
+          "end": 23,
+          "id": "1839263401845075974",
+          "start": 15,
+          "username": "0Yowlry"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126538674586423735",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126324598308569257",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gunmu0721: @0Yowlry 手机就是 Pixel，平板就是 Pixel Tablet，电脑就是 Chromebook，手表就是 Pixel Watch，耳机就是 Pixel Buds，手环就是 Fitbit，电视盒子就是 Google TV Streamer…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1945767299912511488",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10042847655",
+              "name": "Fitbit"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Fitness",
+              "id": "872553326499422208",
+              "name": "Fitness"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Fitness Brands",
+              "id": "917853669017624576",
+              "name": "Fitness Brands"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Brands (Wellness & Health)",
+              "id": "918538050610782208",
+              "name": "Wellness and health brands"
+            }
+          }
+        ],
+        "conversation_id": "2126538674586423735",
+        "created_at": "2026-11-28T04:48:23.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T05:48:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126538674586423735"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2112056419679891456",
+              "start": 3,
+              "username": "gunmu0721"
+            },
+            {
+              "end": 23,
+              "id": "1839263401845075974",
+              "start": 15,
+              "username": "0Yowlry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126538674586423735",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126324598308569257",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gunmu0721: @0Yowlry 手机就是 Pixel，平板就是 Pixel Tablet，电脑就是 Chromebook，手表就是 Pixel Watch，耳机就是 Pixel Buds，手环就是 Fitbit，电视盒子就是 Google TV Streamer…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2112056419679891456",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1412579054855671809",
+              "name": "Google Innovation"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1148689566112477184",
+              "name": "Wi-Fi"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10042847655",
+              "name": "Fitbit"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Fitness",
+              "id": "872553326499422208",
+              "name": "Fitness"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Fitness Brands",
+              "id": "917853669017624576",
+              "name": "Fitness Brands"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Brands (Wellness & Health)",
+              "id": "918538050610782208",
+              "name": "Wellness and health brands"
+            }
+          }
+        ],
+        "conversation_id": "2126293737974468944",
+        "created_at": "2026-11-27T14:37:44.000Z",
+        "display_text_range": [
+          9,
+          202
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:37:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126324598308569257"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1839263401845075974",
+              "start": 0,
+              "username": "0Yowlry"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126324598308569257",
+        "in_reply_to_user_id": "1839263401845075974",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "手机就是 Pixel，平板就是 Pixel Tablet，电脑就是 Chromebook，手表就是 Pixel Watch，耳机就是 Pixel Buds，手环就是 Fitbit，电视盒子就是 Google TV Streamer，路由器就是 Nest Wifi，智能家居就是 Nest，手机芯片就是 Tensor，AI 算力芯片就是 TPU，量子芯片就是 Willow。\n手机系统就是 Android，手表系统就是 Wear OS，车机系统就是 Android Auto，电视系统就是 Google TV，电脑系统就是 ChromeOS，头显系统就是 Android XR，实验系统就是 Fuchsia，浏览器就是 Chrome，浏览器内核就是 Chromium，JS 引擎就是 V8，网络拥塞控制就是 BBR，传输协议就是 QUIC，图片格式就是 WebP，视频编码就是 VP9，字体库就是 Google Fonts（思源黑体 Noto）。\n搜索就是 Google Search，邮箱就是 Gmail，视频就是 YouTube，音乐就是 YouTube Music，导航就是 Google Maps，看地球就是 Google Earth，云盘就是 Google Drive，相册就是 Google Photos，翻译就是 Google Translate，通话就是 Google Meet，聊天就是 Google Chat，日历就是 Google Calendar，文档就是 Google Docs，表格就是 Google Sheets，幻灯片就是 Google Slides，表单就是 Google Forms，笔记就是 Google Keep，待办就是 Google Tasks，通讯录就是 Google Contacts，输入法就是 Gboard，应用商店就是 Google Play，电子钱包就是 Google Wallet，密码管理就是 Google Password Manager，二步验证就是 Google Authenticator，新闻就是 Google News，查机票就是 Google Flights，看财经就是 Google Finance，查论文就是 Google Scholar，看热搜趋势就是 Google Trends，投放就是 Google Ads，数据统计就是 Google Analytics。\n人工智能就是 Gemini，科研就是 DeepMind，开源模型就是 Gemma，AI 笔记就是 NotebookLM，生图就是 Imagen，生视频就是 Veo，生音乐就是 Lyria，AI 调试台就是 Google AI Studio，企业级 AI 平台就是 Vertex AI，AI 生物制药就是 Isomorphic Labs（AlphaFold）。\n开发、开源与基础设施\nAI IDE 就是 Antigravity（反重力），云端 IDE 就是 Firebase Studio（原 Project IDX），安卓开发就是 Android Studio，终端 Agent 就是 Gemini CLI，异步编程 Agent 就是 Jules，后端语言就是 Go，客户端语言就是 Dart，跨端框架就是 Flutter，前端框架就是 Angular，深度学习框架就是 TensorFlow 和 JAX，构建工具就是 Bazel，容器编排就是 Kubernetes（K8s），RPC 框架就是 gRPC，序列化协议就是 Protobuf，后端即服务就是 Firebase，云服务器就是 GCP，在线算力笔记本就是 Colab，数据竞赛就是 Kaggle，代码评审就是 Gerrit，漏洞猎手就是 Project Zero，人机验证就是 reCAPTCHA，公共 DNS 就是 8.8.8.8，光纤宽带就是 Google Fiber，手机卡就是 Google Fi。\n前沿黑科技与 Alphabet 宇宙\n打车就是 Waymo，无人机送货就是 Wing，抗衰老研究就是 Calico，生命科学就是 Verily，逛博物馆就是 Google Arts & Culture，风险投资就是 GV，背后的总舵主就是 Alphabet。\n断网小游戏就是 Chrome 小恐龙，网页彩蛋就是 Google Gravity，年度春晚就是 Google I/O，曾经的座右铭就是 Don't be evil，而一切的最终归宿就是 Killed by Google（顺手给 Google Reader、Inbox、Google+、Stadia 和 Google Domains 上柱香）。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 4241,
+          "like_count": 74,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126293737974468944",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0Yowlry 手机就是 Pixel，平板就是 Pixel Tablet，电脑就是 Chromebook，手表就是 Pixel Watch，耳机就是 Pixel Buds，手环就是 Fitbit，电视盒子就是 Google TV Streamer，路由器就是 Nest Wifi，智能家居就是 Nest，手机芯片就是 Tensor，AI 算力芯片就是 TPU，量子芯片就是 Willow。\n手机系统就是"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-17T08:47:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "SG",
+              "full_name": "Singapore",
+              "geo": {
+                "coordinates": [
+                  103.8,
+                  1.36667
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "生如夏花之绚烂，死如秋叶之静美\n恋人：@shshu15528",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 19,
+                "username": "shshu15528"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bbzv.de5.net",
+                "end": 23,
+                "expanded_url": "https://bbzv.de5.net/",
+                "start": 0,
+                "url": "https://t.co/npjYNFyA2y"
+              }
+            ]
+          }
+        },
+        "id": "1945767299912511488",
+        "is_identity_verified": false,
+        "location": "新加坡",
+        "most_recent_tweet_id": "2126538674586423735",
+        "name": "柠夏 🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945767299912511488/1785330495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119763005525413888/HrCzxDnT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 592,
+          "like_count": 140,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 216
+        },
+        "url": "https://t.co/npjYNFyA2y",
+        "username": "Bbzv0186",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-19T05:41:56.000Z",
+        "description": "",
+        "id": "2112056419679891456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126511109234672079",
+        "name": "滚木",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112056914507124736/Lx_LTASQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 54,
+          "like_count": 350,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 374
+        },
+        "url": "",
+        "username": "gunmu0721",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-26T11:19:31.000Z",
+        "description": "Anime | Minecraft | GirlsBand | Game | NaturalScience | InfoTech | Journey | Aerospace | Plants vs. Zombies | Magical Girl Witch Trials | AmongUs",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/hVAh6DqcSt",
+                "end": 23,
+                "expanded_url": "https://discord.gg/hVAh6DqcSt",
+                "start": 0,
+                "url": "https://t.co/ZSXFRxfEp4"
+              }
+            ]
+          }
+        },
+        "id": "1839263401845075974",
+        "is_identity_verified": false,
+        "location": "Neoaurorium City",
+        "most_recent_tweet_id": "2126489133841621284",
+        "name": "𝓶𝓸𝓻𝓽𝓲𝓼ちゃんですわ",
+        "pinned_tweet_id": "2089409688328884515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1839263401845075974/1738872464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971955303194546176/7EbSCYUF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2783,
+          "following_count": 4459,
+          "like_count": 100542,
+          "listed_count": 13,
+          "media_count": 874,
+          "tweet_count": 29661
+        },
+        "url": "https://t.co/ZSXFRxfEp4",
+        "username": "0Yowlry",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

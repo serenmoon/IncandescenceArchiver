@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126977400877768704"
+      ]
+    },
+    "author_id": "1945767299912511488",
+    "conversation_id": "2126977617761062963",
+    "created_at": "2026-11-29T09:52:36.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T10:52:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126977617761062963"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "轻松筹，大平台，筹款快。民政部官方指定求助平台。",
+          "display_url": "m.qsmutual.com/fund/detail?pr…",
+          "end": 33,
+          "expanded_url": "https://m.qsmutual.com/fund/detail?projuuid=707d9690-2f56-4e1b-adb1-84b862e94c5b",
+          "start": 10,
+          "status": 200,
+          "title": "轻松筹",
+          "unwound_url": "https://m.qsmutual.com/fund/detail?projuuid=707d9690-2f56-4e1b-adb1-84b862e94c5b",
+          "url": "https://t.co/r4qAWRInEg"
+        },
+        {
+          "display_url": "pic.x.com/PZY0vkaqL5",
+          "end": 57,
+          "expanded_url": "https://x.com/Bbzv0186/status/2126977617761062963/photo/1",
+          "media_key": "3_2126977400877768704",
+          "start": 34,
+          "url": "https://t.co/PZY0vkaqL5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126977617761062963",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2126977400877768704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "祝他早日安好\n损款 https://t.co/r4qAWRInEg https://t.co/PZY0vkaqL5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126977400877768704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSKrUiaYAAadm0.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126977400877768704"
+          ]
+        },
+        "author_id": "1945767299912511488",
+        "conversation_id": "2126977617761062963",
+        "created_at": "2026-11-29T09:52:36.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:52:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126977617761062963"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "轻松筹，大平台，筹款快。民政部官方指定求助平台。",
+              "display_url": "m.qsmutual.com/fund/detail?pr…",
+              "end": 33,
+              "expanded_url": "https://m.qsmutual.com/fund/detail?projuuid=707d9690-2f56-4e1b-adb1-84b862e94c5b",
+              "start": 10,
+              "status": 200,
+              "title": "轻松筹",
+              "unwound_url": "https://m.qsmutual.com/fund/detail?projuuid=707d9690-2f56-4e1b-adb1-84b862e94c5b",
+              "url": "https://t.co/r4qAWRInEg"
+            },
+            {
+              "display_url": "pic.x.com/PZY0vkaqL5",
+              "end": 57,
+              "expanded_url": "https://x.com/Bbzv0186/status/2126977617761062963/photo/1",
+              "media_key": "3_2126977400877768704",
+              "start": 34,
+              "url": "https://t.co/PZY0vkaqL5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126977617761062963",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126977400877768704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "祝他早日安好\n损款 https://t.co/r4qAWRInEg https://t.co/PZY0vkaqL5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-17T08:47:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "SG",
+              "full_name": "Singapore",
+              "geo": {
+                "coordinates": [
+                  103.8,
+                  1.36667
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "生如夏花之绚烂，死如秋叶之静美\n恋人：@shshu15528",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 19,
+                "username": "shshu15528"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bbzv.de5.net",
+                "end": 23,
+                "expanded_url": "https://bbzv.de5.net/",
+                "start": 0,
+                "url": "https://t.co/npjYNFyA2y"
+              }
+            ]
+          }
+        },
+        "id": "1945767299912511488",
+        "is_identity_verified": false,
+        "location": "新加坡",
+        "most_recent_tweet_id": "2126977617761062963",
+        "name": "柠夏 🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945767299912511488/1785330495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119763005525413888/HrCzxDnT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 595,
+          "like_count": 140,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 220
+        },
+        "url": "https://t.co/npjYNFyA2y",
+        "username": "Bbzv0186",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
