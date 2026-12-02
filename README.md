@@ -584,6 +584,4 @@ Copyright © 2026 sjshb57
 
 每个账号目录下的结构见上文「目录结构」；`accounts/{USERNAME}/wayback_snapshots/index.json` 是前端读取的索引，`html/` 是清洗后的快照页面。
 
-> 上面这段由 `setup.yml` 自动维护；下面没有这个标记时，脚本会跳过生成、保留你自己的 README。
-
-<!-- auto-generated-archive-readme -->
+> 本节由 `setup.yml` 的「生成 README」步骤自动维护。该步骤只会在**没有 README** 或 **README 带自动生成标记**时才重写；本 README 是仓库自带的工具文档、不含该标记，因此后续运行不会覆盖它。
