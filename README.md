@@ -7,6 +7,33 @@
 
 ---
 
+## 在线访问
+
+本仓库同时是**存档数据仓库**，存档结果已经部署在 GitHub Pages，直接开浏览器就能看，不需要装任何东西：
+
+**主入口** → <https://serenmoon.github.io/IncandescenceArchiver/>
+
+打开后是白炽阅读器网页版，顶部/侧边切换账号。也可以在地址后面加 `?a=账号名` 直接进某个账号：
+
+| 账号 | 直达链接 | 收录条数 |
+| --- | --- | --- |
+| @Bbzv0186 | <https://serenmoon.github.io/IncandescenceArchiver/?a=Bbzv0186> | 410 |
+| @shshu15528 | <https://serenmoon.github.io/IncandescenceArchiver/?a=shshu15528> | 92 |
+
+> 条数会随增量抓取变化，以页面实际显示为准；`?a=` 参数大小写不敏感。
+
+其它入口：
+
+| 用途 | 地址 |
+| --- | --- |
+| 仓库源码 | <https://github.com/serenmoon/IncandescenceArchiver> |
+| Actions 运行记录 | <https://github.com/serenmoon/IncandescenceArchiver/actions> |
+| 单账号索引（前端用） | `accounts/{USERNAME}/wayback_snapshots/index.json` |
+
+**更新频率**：每天北京时间 00:00 自动增量（见下文 `update.yml`）。GitHub 的定时任务在高峰期可能延迟几分钟到半小时；打开 Actions 页面看到最近一次「增量更新」变绿即表示已更新。
+
+---
+
 ### 附注
 
 > Twitter 存档组织：[TwitterArchiver](https://github.com/TwitterArchiver) 已成立
@@ -473,7 +500,7 @@ retry --image-failed-all / --video-failed-all / --avatar-failed-all
 
 **账号列表来源**：`update.yml` / `retry_all.yml` 优先扫描 `accounts/` 下含 `wayback_snapshots` 的子目录；扫不到才回退用仓库名当用户名（三个 workflow 都还支持可选的 `accounts.txt`，一行一个账号，`#` 开头为注释）。
 
-**并发与推送**：三个 workflow 共用 `concurrency: archive-data` 组，同一时间只会跑一个，避免并发 push 打架；每次 push 前都会 `git pull --rebase --autostash`。
+**并发与推送**：三个 workflow 共用 `concurrency: archive-data` 组，同一时间只会跑一个，避免并发 push 打架；每次 push 前会先 `git pull --no-rebase -X ours`（README/index.html 每次都由 workflow 重新生成，冲突时保留本次结果，不会卡在 rebase 状态把 push 顶掉）。
 
 **超大文件**：单个文件超过 100MB（GitHub 硬限制）会被 `git rm --cached` 移出索引，并自动写入 `.gitignore`，下次 `git add -A` 不会再把它加回来。
 
@@ -490,6 +517,12 @@ retry --image-failed-all / --video-failed-all / --avatar-failed-all
 **Actions 里 `git push` 失败 / 403** — 检查仓库 Settings → Actions → General 的 Workflow permissions 是否给了 `Read and write`；要链式派发别的 workflow，还需要自建 `DISPATCH_TOKEN`（PAT）secret。
 
 **Actions 拉到的 `archive.py` 和仓库里的不一致** — workflow 默认优先用仓库根目录自带的 `archive.py`，没有再拉 `ARCHIVE_PY_URL`（默认 `sjshb57/Test` 的 CI 调优副本）。想固定版本就在 Settings → Variables 里设 `ARCHIVE_PY_URL` 指向自己的 fork/commit。
+
+**Pages 打不开 / 显示 404** — 检查 Settings → Pages 的 Source 是否为 `main` 分支 `/` 根目录；首次建档后 Pages 需要几十秒构建。构建失败时去 Actions 看 `pages build and deployment` 的日志。
+
+**页面白屏但数据是好的** — 多半是 `index.html` 里的账号列表被写坏（例如 `[Bbzv0186, shshu15528]` 少了引号）。正确的应为 `['Bbzv0186','shshu15528']`；重新跑一次 `setup.yml` 或 `update.yml` 会重写这一行。
+
+**定时任务没准时跑** — GitHub 免费版 `schedule` 高峰期会延迟（实测出现过延迟数小时）。着急的话在 Actions 页面手动 `Run workflow`；想提高命中率可以在 `update.yml` 里多加一条 cron（例如 `'0 4 * * *'`）让调度更密集。
 
 ---
 
@@ -542,11 +575,15 @@ Copyright © 2026 sjshb57
 
 本仓库（`serenmoon/IncandescenceArchiver`）同时作为存档数据仓库使用，每天北京时间 00:00 自动增量：
 
-- [@Bbzv0186](https://twitter.com/Bbzv0186)
-- [@shshu15528](https://twitter.com/shshu15528)
+| 账号 | 存档目录 | 在线浏览 | 数据来源 |
+| --- | --- | --- | --- |
+| [@Bbzv0186](https://twitter.com/Bbzv0186) | `accounts/Bbzv0186/` | [打开](https://serenmoon.github.io/IncandescenceArchiver/?a=Bbzv0186) | Wayback Machine |
+| [@shshu15528](https://twitter.com/shshu15528) | `accounts/shshu15528/` | [打开](https://serenmoon.github.io/IncandescenceArchiver/?a=shshu15528) | Wayback Machine |
 
-在线浏览：<https://serenmoon.github.io/IncandescenceArchiver/>
+**在线浏览总入口**：<https://serenmoon.github.io/IncandescenceArchiver/>
 
-> 上面这段由 `setup.yml` 自动维护；仓库里没有下面这个标记时，脚本会跳过生成、保留你自己的 README。
+每个账号目录下的结构见上文「目录结构」；`accounts/{USERNAME}/wayback_snapshots/index.json` 是前端读取的索引，`html/` 是清洗后的快照页面。
+
+> 上面这段由 `setup.yml` 自动维护；下面没有这个标记时，脚本会跳过生成、保留你自己的 README。
 
 <!-- auto-generated-archive-readme -->
