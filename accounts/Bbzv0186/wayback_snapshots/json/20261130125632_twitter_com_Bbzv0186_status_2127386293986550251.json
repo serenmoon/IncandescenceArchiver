@@ -1,0 +1,412 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1945767299912511488",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597105094656",
+          "name": "TV/Movies Related - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "BBC",
+          "id": "1065659570578612224",
+          "name": "BBC"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "BBC",
+          "id": "1065659570578612224",
+          "name": "BBC"
+        }
+      }
+    ],
+    "conversation_id": "2127386293986550251",
+    "created_at": "2026-11-30T12:56:32.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T13:56:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127386293986550251"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1445253418742792197",
+          "start": 3,
+          "username": "Neko_Deer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127386293986550251",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127289524007190686",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Neko_Deer: 希望大家关注一下反戒网瘾、反扭转救助志愿者 牧鸢（王宇航） 的遭遇。\n\n过去几年，他长期活跃于中文互联网，参与性少数群体救助、封闭式戒网瘾机构调查，帮助遭受家庭强制矫正和机构限制的青少年寻求救助，也曾参与 BBC 关于中国封闭式纪律学校的调查项目。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1945767299912511488",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          }
+        ],
+        "conversation_id": "2127386293986550251",
+        "created_at": "2026-11-30T12:56:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:56:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127386293986550251"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1445253418742792197",
+              "start": 3,
+              "username": "Neko_Deer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127386293986550251",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127289524007190686",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Neko_Deer: 希望大家关注一下反戒网瘾、反扭转救助志愿者 牧鸢（王宇航） 的遭遇。\n\n过去几年，他长期活跃于中文互联网，参与性少数群体救助、封闭式戒网瘾机构调查，帮助遭受家庭强制矫正和机构限制的青少年寻求救助，也曾参与 BBC 关于中国封闭式纪律学校的调查项目。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1445253418742792197",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597105094656",
+              "name": "TV/Movies Related - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BBC",
+              "id": "1065659570578612224",
+              "name": "BBC"
+            }
+          }
+        ],
+        "conversation_id": "2127289524007190686",
+        "created_at": "2026-11-30T06:32:00.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T07:32:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127289524007190686"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127289524007190686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 445,
+                "start": 442,
+                "tag": "牧鸢"
+              },
+              {
+                "end": 453,
+                "start": 446,
+                "tag": "反戒网瘾学校"
+              },
+              {
+                "end": 458,
+                "start": 454,
+                "tag": "反扭转"
+              },
+              {
+                "end": 465,
+                "start": 459,
+                "tag": "性少数权益"
+              },
+              {
+                "end": 472,
+                "start": 466,
+                "tag": "青少年保护"
+              }
+            ]
+          },
+          "text": "希望大家关注一下反戒网瘾、反扭转救助志愿者 牧鸢（王宇航） 的遭遇。\n\n过去几年，他长期活跃于中文互联网，参与性少数群体救助、封闭式戒网瘾机构调查，帮助遭受家庭强制矫正和机构限制的青少年寻求救助，也曾参与 BBC 关于中国封闭式纪律学校的调查项目。\n\n2026年9月，《新民晚报》还报道了他参与浙江新昌相关机构受害者救助的经历。\n\n然而，2026年10月，他因一起肢体冲突事件被刑事拘留。此后，其伴侣亚明持续公开案件进展、寻求律师帮助，并为其筹集法律援助费用。11月13日，亚明表示取保候审申请未获成功；11月14日，公开了牧鸢从看守所寄出的来信。\n\n目前，案件后续进展仍有待进一步核实。\n\n我希望更多人能够看到这件事。\n\n同时，也希望大家关注那些长期处于公众视野之外的民间救助者：当有人帮助被困的青少年时，谁来保护这些救助者？当核心志愿者无法继续工作时，那些等待帮助的人又该怎么办？\n\n请转发、讨论，让这件事获得更多关注。\n\n关注牧鸢的案件进展，也关注那些仍然需要帮助的青少年。\n\n#牧鸢 #反戒网瘾学校 #反扭转 #性少数权益 #青少年保护"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1575,
+          "like_count": 62,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "希望大家关注一下反戒网瘾、反扭转救助志愿者 牧鸢（王宇航） 的遭遇。\n\n过去几年，他长期活跃于中文互联网，参与性少数群体救助、封闭式戒网瘾机构调查，帮助遭受家庭强制矫正和机构限制的青少年寻求救助，也曾参与 BBC 关于中国封闭式纪律学校的调查项目。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-07-17T08:47:57.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "SG",
+              "full_name": "Singapore",
+              "geo": {
+                "coordinates": [
+                  103.8,
+                  1.36667
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "生如夏花之绚烂，死如秋叶之静美\n恋人：@shshu15528",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 19,
+                "username": "shshu15528"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bbzv.de5.net",
+                "end": 23,
+                "expanded_url": "https://bbzv.de5.net/",
+                "start": 0,
+                "url": "https://t.co/npjYNFyA2y"
+              }
+            ]
+          }
+        },
+        "id": "1945767299912511488",
+        "is_identity_verified": false,
+        "location": "新加坡",
+        "most_recent_tweet_id": "2127386293986550251",
+        "name": "柠夏 🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945767299912511488/1785330495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119763005525413888/HrCzxDnT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 541,
+          "following_count": 596,
+          "like_count": 142,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 222
+        },
+        "url": "https://t.co/npjYNFyA2y",
+        "username": "Bbzv0186",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-05T05:04:11.000Z",
+        "description": "这里是Magma! | MtF扩列Q群:274789237 | API中转站Q群:1020991480",
+        "id": "1445253418742792197",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127344061401182503",
+        "name": "江千梓",
+        "pinned_tweet_id": "2125578309769793794",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1445253418742792197/1778152138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125828997900836864/MzAzf8J6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2468,
+          "following_count": 7482,
+          "like_count": 17624,
+          "listed_count": 2,
+          "media_count": 3,
+          "tweet_count": 631
+        },
+        "url": "",
+        "username": "Neko_Deer",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
