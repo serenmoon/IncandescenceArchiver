@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-03T17:48:16",
+  "last_updated": "2026-12-03T17:49:26",
   "html": {
     "https://web.archive.org/web/20260528140618if_/https://twitter.com/Bbzv0186/status/2059999711675752494": {
       "status": "done",
@@ -3356,16 +3356,18 @@
       "last_updated": "2026-12-01T06:31:42"
     },
     "https://pbs.twimg.com/profile_images/2090704079244955648/09gAhiPc_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261129100644_twitter_com_Bbzv0186_status_2126981174673523072.json"
-      ]
+      ],
+      "last_updated": "2026-12-03T17:49:25"
     },
     "https://pbs.twimg.com/profile_images/2125828997900836864/MzAzf8J6_normal.jpg": {
-      "status": "unknown",
+      "status": "done",
       "referenced_by": [
         "20261130125632_twitter_com_Bbzv0186_status_2127386293986550251.json"
-      ]
+      ],
+      "last_updated": "2026-12-03T17:49:25"
     }
   },
   "media": {
@@ -6448,7 +6450,7 @@
       "last_updated": "2026-12-01T06:19:57"
     },
     "20261129100644_twitter_com_Bbzv0186_status_2126981174673523072.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [
           "https://pbs.twimg.com/media/HYR1MFpaEAAN5p-.jpg"
@@ -6459,10 +6461,10 @@
           "https://pbs.twimg.com/profile_images/2090704079244955648/09gAhiPc_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-03T17:47:24"
+      "last_updated": "2026-12-03T17:49:25"
     },
     "20261130125632_twitter_com_Bbzv0186_status_2127386293986550251.json": {
-      "status": "unknown",
+      "status": "done",
       "depends_on": {
         "images": [],
         "videos": [],
@@ -6471,7 +6473,7 @@
           "https://pbs.twimg.com/profile_images/2125828997900836864/MzAzf8J6_normal.jpg"
         ]
       },
-      "last_updated": "2026-12-03T17:47:24"
+      "last_updated": "2026-12-03T17:49:25"
     }
   }
 }
